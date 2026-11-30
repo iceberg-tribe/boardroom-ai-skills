@@ -107,4 +107,4 @@ Open an issue or reach out directly.
 
 ---
 
-*MIT License. Use freely. Attribution appreciated but not required.*
+*[MIT License](LICENSE). Use freely. Attribution appreciated but not required.*
