@@ -32,12 +32,14 @@ That is what most AI advice for executives is not designed to do.
 
 ## How to Use These Skills
 
-These skills work inside Claude. To use any skill:
+Each skill lives in its own folder as `skills/<skill-name>/SKILL.md`. To use one:
 
-1. Open [Claude](https://claude.ai)
-2. Copy the contents of any `SKILL.md` file
+1. Open [Claude](https://claude.ai), or the AI assistant you already use
+2. Copy the contents of the skill's `SKILL.md` file
 3. Paste it at the start of a new conversation
 4. Follow the prompts
+
+If you use Claude Code, you can instead copy a skill's folder into `~/.claude/skills/` so it loads on its own when the situation comes up.
 
 No setup required. No data leaves your conversation. You don't need a technical background — you need the problem the skill is designed for.
 
@@ -51,9 +53,9 @@ Before strategy, there is the moment of pressure: the board question you weren't
 
 | Skill | What it does |
 |---|---|
-| [**name-the-pressure**](skills/pressure/name-the-pressure.md) | Surface the exact form your AI adoption pressure is taking — board mandate, competitive signal, internal fracture, vendor migration, talent pressure — before you're required to respond publicly. Each type requires a different response. Most executives are responding to all of them at once without naming them separately. |
-| [**ai-theatre-detector**](skills/pressure/ai-theatre-detector.md) | After a vendor pitch, internal proposal, or board presentation: run a structured diagnostic across six dimensions to distinguish genuine AI capability from performance. Produces a calibrated verdict and the one question to ask before any further engagement. |
-| [**vendor-interrogation**](skills/pressure/vendor-interrogation.md) | Generate the questions that cut through the demo. Most AI vendor meetings are structured to answer questions you didn't ask. This skill generates the ones you should have asked — organised by the moment in the meeting when they land hardest. |
+| [**name-the-pressure**](skills/name-the-pressure/SKILL.md) | Surface the exact form your AI adoption pressure is taking — board mandate, competitive signal, internal fracture, vendor migration, talent pressure — before you're required to respond publicly. Each type requires a different response. Most executives are responding to all of them at once without naming them separately. |
+| [**ai-theatre-detector**](skills/ai-theatre-detector/SKILL.md) | After a vendor pitch, internal proposal, or board presentation: run a structured diagnostic across six dimensions to distinguish genuine AI capability from performance. Produces a calibrated verdict and the one question to ask before any further engagement. |
+| [**vendor-interrogation**](skills/vendor-interrogation/SKILL.md) | Generate the questions that cut through the demo. Most AI vendor meetings are structured to answer questions you didn't ask. This skill generates the ones you should have asked — organised by the moment in the meeting when they land hardest. |
 
 ---
 
@@ -61,9 +63,9 @@ Before strategy, there is the moment of pressure: the board question you weren't
 
 | Skill | What it does |
 |---|---|
-| [**board-narrative**](skills/strategy/board-narrative.md) | Turn your current AI posture into a coherent narrative for a board or investor audience. Structured around four distinct narrative postures — Deliberate Progression, Informed Caution, Active Reorientation, Foundation Building — so you're not inventing the frame from scratch. |
-| [**ai-strategy-brief**](skills/strategy/ai-strategy-brief.md) | Produce a one-page internal brief using a three-column structure: what you're doing, what you've decided not to do, and what you're deferring and why. The discipline of completing all three columns is the strategy. |
-| [**build-buy-partner**](skills/strategy/build-buy-partner.md) | Structured framework for deciding whether to build AI capability internally, buy it from a vendor, or access it through a partnership — calibrated to the specific dynamics of AI: rapid depreciation, vendor lock-in risk, talent scarcity, and the difference between commodity and strategic capability. |
+| [**board-narrative**](skills/board-narrative/SKILL.md) | Turn your current AI posture into a coherent narrative for a board or investor audience. Structured around four distinct narrative postures — Deliberate Progression, Informed Caution, Active Reorientation, Foundation Building — so you're not inventing the frame from scratch. |
+| [**ai-strategy-brief**](skills/ai-strategy-brief/SKILL.md) | Produce a one-page internal brief using a three-column structure: what you're doing, what you've decided not to do, and what you're deferring and why. The discipline of completing all three columns is the strategy. |
+| [**build-buy-partner**](skills/build-buy-partner/SKILL.md) | Structured framework for deciding whether to build AI capability internally, buy it from a vendor, or access it through a partnership — calibrated to the specific dynamics of AI: rapid depreciation, vendor lock-in risk, talent scarcity, and the difference between commodity and strategic capability. |
 
 ---
 
@@ -71,8 +73,8 @@ Before strategy, there is the moment of pressure: the board question you weren't
 
 | Skill | What it does |
 |---|---|
-| [**ai-readiness-read**](skills/organisation/ai-readiness-read.md) | Four-dimension assessment that surfaces your organisation's actual AI readiness — separate from its stated readiness. Identifies genuine capability pockets, maps the priority gaps, and produces the one thing that, if fixed, would most improve your position in the next 6 months. |
-| [**change-resistance-map**](skills/organisation/change-resistance-map.md) | Map the resistance landscape before an AI initiative is announced. Five resistance types — threat, trust, workload, governance, coordination — each with specific signals and specific responses. Most AI initiatives fail here, not in the technology. |
+| [**ai-readiness-read**](skills/ai-readiness-read/SKILL.md) | Four-dimension assessment that surfaces your organisation's actual AI readiness — separate from its stated readiness. Identifies genuine capability pockets, maps the priority gaps, and produces the one thing that, if fixed, would most improve your position in the next 6 months. |
+| [**change-resistance-map**](skills/change-resistance-map/SKILL.md) | Map the resistance landscape before an AI initiative is announced. Five resistance types — threat, trust, workload, governance, coordination — each with specific signals and specific responses. Most AI initiatives fail here, not in the technology. |
 
 ---
 
@@ -80,20 +82,20 @@ Before strategy, there is the moment of pressure: the board question you weren't
 
 | Skill | What it does |
 |---|---|
-| [**powertalk-ai**](skills/communication/powertalk-ai.md) | Five specific moves that shift AI conversation from posture to substance: the honest anchor, the specific claim, the named uncertainty, the calibrated disagreement, and the honest "I don't know." For any high-stakes room where generic AI confidence is the norm and calibrated clarity is the differentiator. |
-| [**stakeholder-translation**](skills/communication/stakeholder-translation.md) | Translate the same AI position into the specific register of each audience — board, investors, regulators, clients, employees, media — without changing the underlying substance or creating contradictions across versions. |
+| [**powertalk-ai**](skills/powertalk-ai/SKILL.md) | Five specific moves that shift AI conversation from posture to substance: the honest anchor, the specific claim, the named uncertainty, the calibrated disagreement, and the honest "I don't know." For any high-stakes room where generic AI confidence is the norm and calibrated clarity is the differentiator. |
+| [**stakeholder-translation**](skills/stakeholder-translation/SKILL.md) | Translate the same AI position into the specific register of each audience — board, investors, regulators, clients, employees, media — without changing the underlying substance or creating contradictions across versions. |
 
 ---
 
 ## Who Built This
 
-I build infrastructure for AI systems — the layer below the demos, where the real constraints live. I've designed cryptographic protocols for AI agent identity, geospatial intelligence platforms, and multi-agent architectures. My orientation is toward the foundational layer: what has to be true for the thing above it to work.
+I'm Dhruv Arora. I run [Iceberg Tribe Advisory](https://advisory.icebergtribe.com), which sits on the buyer's side of AI decisions: before a contract is signed, while a system is built or piloted, and when it comes up for renewal. Before that, I spent years leading large digital transformations and teams of 50+ in regulated financial services.
 
 I built these skills because the executives I talk to are being handed the wrong tools for the problem they have. The problem is not AI literacy. It is **epistemic navigation** — knowing what to believe, in a domain where the incentives of almost every person in the room are misaligned with telling you the truth simply.
 
-If you want to think through what you're navigating — not a pitch, not a proposal, just a conversation — I'm occasionally available for exactly that.
+If you want to think through what you're navigating — not a pitch, not a proposal, just a conversation — book a free 30-minute call.
 
-→ [Let's talk](https://theattempt.icebergtribe.com)
+→ [Book a call](https://cal.com/icebergtribe/ai-advisory)
 
 ---
 
@@ -105,4 +107,4 @@ Open an issue or reach out directly.
 
 ---
 
-*MIT License. Use freely. Attribution appreciated but not required.*
+*[MIT License](LICENSE). Use freely. Attribution appreciated but not required.*
