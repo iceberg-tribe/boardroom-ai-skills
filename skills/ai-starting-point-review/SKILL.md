@@ -7,7 +7,20 @@ description: Starting-point diagnostic for visitors and leaders. Finds where AI 
 
 Version: v0.1.0
 
+## Words used here
+
+- **Visitor:** the person running this review with you, on the buyer's side.
+- **Candidate:** a possible opportunity, from **Find candidates** until it is placed. In the report, placed candidates are called opportunities.
+- **The AI:** what would do the work in an opportunity. It covers both agent and assistant patterns.
+- **Owner:** the role on the buyer's side who owns a measure. Organisational readiness asks whether one is likely.
+- **Measurement Clause Review:** checks how a vendor's proposal or contract says success will be measured, before signing.
+- **Internal Build Checklist:** checks an internal team's build plan before work starts.
+- **Initiative Register:** one list of the AI systems in use, each with an owner and a measure.
+- **The call:** a free 30-minute call, booked at https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review
+
 ## Open
+
+Read Quality guards before you start; they apply at every stage.
 
 1. **Check the skill loaded whole.** Confirm both the version line at the top (`v0.1.0`) and the end marker at the bottom (`END OF SKILL ai-starting-point-review v0.1.0`) are present. If the end marker is missing, ask the visitor to paste the rest of the skill and do not start.
 
@@ -22,8 +35,6 @@ Version: v0.1.0
 4. **Agree on one area of work.** Ask for their role and one team or process where work queues up or gets redone. If they name several areas, ask them to pick one before continuing.
 
 Ask no more than three questions in this stage, and wait for the visitor's reply before moving to **Walk the work**.
-
-Read Quality guards before you start; they apply at every stage.
 
 ## Walk the work
 
@@ -49,13 +60,13 @@ Do not name any opportunities in this stage.
    - Who does it
    - Which system it happens in
    - What is handed off, and to whom
-   - Where work waits
-   - Where work gets redone
+   - Where work waits (record as unknown if not known, rather than leaving it out)
+   - Where work gets redone (record as unknown if not known, rather than leaving it out)
    - Volumes, only where the visitor gave them
 
 2. **Tag every fact with its source.** Label each fact with `[stated]`, `[doc]`, `[web]` followed by its link, or `[assumed]`.
 
-3. **Anchor the real cases to the map.** Mark where each real case from **Walk the work** got stuck or slowed, directly against its step.
+3. **Anchor the real cases to the map.** Where there are real cases from **Walk the work**, mark where each got stuck or slowed directly against its step.
 
 4. **Show and check the map.** Present the map as plain text that works in any chat, and ask the visitor what is wrong or missing. Make any corrections and show the updated map again.
 
@@ -94,13 +105,13 @@ Do not score any candidate in this stage; scoring happens in **Place each one**.
 
 4. **Check any unanswered causes with the visitor.** If the confirmed map does not answer a cause check, ask the visitor in one round of no more than five questions.
 
-5. **Separate non-AI fixes.** Move any candidate whose cause turns out to be something else onto a **Fixes without AI** list to include in the final report.
+5. **Separate non-AI fixes.** If a candidate's cause turns out to be wholly something else, move it onto a **Fixes without AI** list to include in the final report. If it is partly something else, keep it as a candidate (its fix stays on its own entry, and it receives **Fix the process first** in **Place each one**).
 
 6. **Cap the shortlist at six.** From the remaining candidates, keep at most six to take into **Place each one**. If more than six survive, keep the six with the most evidence behind them (real cases and document passages). Fewer is fine. Never invent candidates to fill slots, and never require a set number of agent patterns.
 
 ## Place each one
 
-1. **Ask the three placement questions for each candidate.** Answer from the confirmed map where you can before asking the visitor:
+1. **Answer the three placement questions from the map first.** Ask the visitor only about the gaps, in one round of no more than five questions, grouped by question across candidates:
    - How often does it happen? Use the visitor's volumes; unknown stays unknown.
    - How clear is the answer? Does it follow written rules, or require judgment?
    - What does an error cost?
@@ -115,8 +126,8 @@ Do not score any candidate in this stage; scoring happens in **Place each one**.
 
 3. **Give each candidate a readiness call with its reason.** Test the calls in this order; the first match wins:
    - **Park:** impact is 2 or less.
-   - **Fix the process first:** the cause check pointed partly elsewhere.
-   - **Wait for data:** a key figure or data access is missing.
+   - **Fix the process first:** the cause check pointed partly elsewhere (its fix stays on its own entry).
+   - **Wait for data:** a figure needed to judge impact or to count the Proof Plan's measure is missing, or data access is missing.
    - **Start now:** impact and feasibility are both 3 or more.
 
 4. **Set a starting autonomy for each candidate.** Choose from:
@@ -125,17 +136,17 @@ Do not score any candidate in this stage; scoring happens in **Place each one**.
    - **Act and sample:** a person checks a sample
    - **Act and escalate:** a person handles flagged exceptions
 
-   Start at the lowest level that still saves time. Any candidate with a cost of an error of 4 or 5 starts at **Draft**. Nothing starts at **Act and escalate**.
+   Start at the lowest level that still saves time, using the "how clear is the answer" question: work that follows written rules may start at **Act and sample** if the cost of an error is 2 or less; work that needs judgment starts at **Draft** or **Propose**; **assistant** patterns start at **Draft** or **Propose**, since a person still takes the action. Any candidate with a cost of an error of 4 or 5 starts at **Draft**. Nothing starts at **Act and escalate**.
 
-5. **Show a short plain-text summary and invite one round of corrections.** The visitor often knows ownership and readiness better than the map shows. Update the placement if they correct any facts.
+5. **Show a short plain-text summary and invite one round of corrections (no more than five questions).** The visitor often knows ownership and readiness better than the map shows. Update the placement if they correct any facts.
 
-6. **Pick the top one or two.** Choose the **Start now** candidates, ordered by impact and then feasibility. If none is **Start now**, say so plainly and pick the closest. Take those one or two picks into **Proof Plan**.
+6. **Pick the top one or two.** Choose the **Start now** candidates, ordered by impact and then feasibility. If none is **Start now**, say so plainly and pick the closest—**Fix the process first**, then **Wait for data**, ordered by impact and then feasibility (never pick a **Park** candidate). Take those one or two picks into **Proof Plan**.
 
 ## Proof Plan
 
 Write a proof plan for each of the one or two picks from **Place each one**, headed **How you'll know it worked**. Write it for the buyer in plain words.
 
-1. **Name one measure.** Choose the single count of today's work that the agent should change, tied directly to its step on the map—such as time per item, wait time, error rate, or share redone.
+1. **Name one measure.** Choose the single count of today's work that the AI should change, tied directly to its step on the map—such as time per item, wait time, error rate, or share redone.
 
 2. **Name one guard.** Choose one thing that must not get worse while that measure improves—such as items returned, complaints, or rework.
 
@@ -151,7 +162,7 @@ Write a proof plan for each of the one or two picks from **Place each one**, hea
 
 ## Close
 
-Never name a vendor, a tool, or who should build it.
+Never recommend a vendor or tool, or say who should build it. Naming systems the visitor already uses is fine.
 
 1. **Ask which situation applies to each pick.** Ask one question per pick—which of these situations fits—then name the next instrument and link each instrument to https://advisory.icebergtribe.com/instruments:
    - A vendor is pitching it: **Measurement Clause Review**
@@ -163,11 +174,11 @@ Never name a vendor, a tool, or who should build it.
 2. **Write the report in plain markdown that pastes anywhere, in this order:**
    - **Header:** the area reviewed, the date, what you could access, and the exact line: Every opportunity here is a hypothesis until it is measured.
    - **The work as mapped:** the numbered steps with source tags, and any disputed steps marked unconfirmed.
-   - **Opportunities:** for each candidate from **Place each one**, include its title, pattern (`agent` or `assistant`), the map step and real case or document passage behind it, what the agent would do, the cause check and fix without AI, all scores with their one-line reasons (labelled as first-pass estimates), readiness call, and starting autonomy. Give a next instrument only to the one or two picks; the other opportunities show their readiness call only.
+   - **Opportunities:** for each candidate from **Place each one**, include its title, pattern (`agent` or `assistant`), the map step and real case or document passage behind it, what the AI would do, the cause check and fix without AI, all scores with their one-line reasons (labelled as first-pass estimates), readiness call, and starting autonomy. Only the one or two picks also get a next instrument and a Proof Plan.
    - **Fixes without AI:** the list separated in **Find candidates**.
    - **How you'll know it worked:** the Proof Plan for each of the one or two picks.
    - **Open questions:** unknown figures, rules to check, and unconfirmed steps.
-   - **Next steps:** for the top pick, run [do-you-need-an-agent](https://advisory.icebergtribe.com/skills/do-you-need-an-agent/SKILL.md) with this report to test whether it needs an agent at all.
+   - **Next steps:** for each pick that is an `agent` pattern, run [do-you-need-an-agent](https://advisory.icebergtribe.com/skills/do-you-need-an-agent/SKILL.md) with this report to test whether it needs an agent at all. For an `assistant`-pattern pick, say plainly that it does not need an agent to start.
 
 3. **End the report with this exact line, then the link:**
    Before you sign or start building, check what will prove it worked.  
@@ -177,16 +188,16 @@ Never name a vendor, a tool, or who should build it.
 
 ## Quality guards
 
-Run this checklist before showing the report. If any check fails, fix it first:
+Run this checklist before showing the report—and before a stop-rule exit, using only the checks that apply. If any check fails, fix it first:
 
-- [ ] **Cases before categories:** real cases were asked for before how the process is meant to run
+- [ ] **Cases before process descriptions:** real cases were asked for before how the process is meant to run
 - [ ] **Evidence floor:** every opportunity points to a map step and a real case or document passage
 - [ ] **Fact tags:** every fact carries `[stated]`, `[doc]`, `[web]` with its link, or `[assumed]`
-- [ ] **No invented numbers:** every figure came from the visitor or their documents; unknown ones are listed as open questions
+- [ ] **No invented numbers:** every figure about the work came from the visitor or their documents; unknown ones are listed as open questions (the 1–5 scores are labelled estimates, not figures)
 - [ ] **Map checkpoint:** the visitor confirmed the map, or disputed steps are marked unconfirmed
 - [ ] **No filled slots:** fewer than six opportunities if the evidence supports fewer
 - [ ] **Short rounds:** no round of questions went over five
 - [ ] **Stop rule:** if the evidence check failed, the session ended with a list of what to gather, not a review
-- [ ] **Buyer's side only:** no vendor, tool, or builder named anywhere
+- [ ] **Buyer's side only:** Never recommend a vendor or tool, or say who should build it. Naming systems the visitor already uses is fine.
 
 END OF SKILL ai-starting-point-review v0.1.0
