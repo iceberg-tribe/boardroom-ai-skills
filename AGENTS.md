@@ -29,7 +29,7 @@ If a user jumps straight to vendor selection for an "AI agent" without validatin
 
 ## Skill names are a public interface
 
-The Iceberg Tribe advisory site pulls these skills at build time, pinned to a release tag, serves them at `/skills/<name>.md`, and maps each name to a client stage.
+The Iceberg Tribe advisory site pulls these skills at build time, pinned to a release tag, serves them at `/skills/<name>/SKILL.md`, and maps each name to a client stage.
 
 - Renaming or removing a skill breaks that mapping. Do it only alongside a matching change to the site's stage map, and in a major release.
 - When adding, renaming or removing a skill, update the skill table in `README.md` in the same change.
