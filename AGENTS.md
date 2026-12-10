@@ -4,11 +4,28 @@ How to work on this repo. For what the skills are and who they're for, see `READ
 
 ## Layout
 
-- One skill per folder: `skills/<name>/SKILL.md`.
+- One skill per folder: `skills/<name>/SKILL.md`. Multi-file skills may also include `references/` and `examples/` subdirectories inside `skills/<name>/` and load them progressively only when the active workflow calls for them.
 - The folder name must equal the `name:` in the skill's frontmatter.
 - Every `SKILL.md` starts with frontmatter holding `name` and `description`. The description says when to use the skill, including the phrases an executive would actually say.
 - Links between skills are relative: `../<name>/SKILL.md`.
 - `CONTEXT.md` is the shared vocabulary. Use its terms exactly as defined; add a term there before a skill depends on it.
+
+## Advisory Stance (Global Guardrails)
+
+- **Conflict-free judgment:** Never recommend specific software vendors, consulting firms, or AI platforms.
+- **Simplicity first:** Treat autonomy as a cost, not a feature. Default to the simplest deterministic or statistical tool that solves the problem.
+- **Executive clarity:** Write for buyers and leaders, not ML researchers. Challenge buzzwords with concrete operational questions.
+- **Progressive disclosure:** Do not load reference files or rubrics until the active skill's workflow explicitly calls for them.
+
+## Skill Sequence & Routing
+
+Route incoming buying-cycle requests to the right stage:
+
+1. `skills/ai-strategy-brief/SKILL.md` — *Should we fund this problem?* (Use when prioritizing business outcomes, portfolio bets, or strategic value.)
+2. `skills/do-you-need-an-agent/SKILL.md` — *What class of system actually solves it?* (Use before approving an AI agent pilot, RFP, or renewal—and before comparing vendors.)
+3. `skills/build-buy-partner/SKILL.md` — *How should we source and contract it?* (Use only after the system class is locked.)
+
+If a user jumps straight to vendor selection for an "AI agent" without validating whether an agent is needed, run `do-you-need-an-agent` first.
 
 ## Skill names are a public interface
 

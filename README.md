@@ -39,9 +39,15 @@ Each skill lives in its own folder as `skills/<skill-name>/SKILL.md`. To use one
 3. Paste it at the start of a new conversation
 4. Follow the prompts
 
-If you use Claude Code, you can instead copy a skill's folder into `~/.claude/skills/` so it loads on its own when the situation comes up.
+If you use Claude Code, you can instead copy a skill's folder into `~/.claude/skills/` so it loads on its own when the situation comes up (multi-file skills like `do-you-need-an-agent` include `references/` and `examples/` loaded progressively as needed).
 
 No setup required. No data leaves your conversation. You don't need a technical background — you need the problem the skill is designed for.
+
+### Buying-Cycle Sequence
+
+1. [**ai-strategy-brief**](skills/ai-strategy-brief/SKILL.md) — *Should we fund this problem?*
+2. [**do-you-need-an-agent**](skills/do-you-need-an-agent/SKILL.md) — *What class of system actually solves it?* (Run before approving an agent pilot, RFP, or comparing vendors.)
+3. [**build-buy-partner**](skills/build-buy-partner/SKILL.md) — *How should we source and contract it?* (Run only after the system class is locked.)
 
 ---
 
@@ -65,6 +71,7 @@ Before strategy, there is the moment of pressure: the board question you weren't
 |---|---|
 | [**board-narrative**](skills/board-narrative/SKILL.md) | Turn your current AI posture into a coherent narrative for a board or investor audience. Structured around four distinct narrative postures — Deliberate Progression, Informed Caution, Active Reorientation, Foundation Building — so you're not inventing the frame from scratch. |
 | [**ai-strategy-brief**](skills/ai-strategy-brief/SKILL.md) | Produce a one-page internal brief using a three-column structure: what you're doing, what you've decided not to do, and what you're deferring and why. The discipline of completing all three columns is the strategy. |
+| [**do-you-need-an-agent**](skills/do-you-need-an-agent/SKILL.md) | Pre-commit architecture gate: tests whether a proposed "AI agent" should actually be plain code, classical ML, an OR solver, or a single API call—and if an agent is justified, scores technical and commercial fit before approving a build or RFP. |
 | [**build-buy-partner**](skills/build-buy-partner/SKILL.md) | Structured framework for deciding whether to build AI capability internally, buy it from a vendor, or access it through a partnership — calibrated to the specific dynamics of AI: rapid depreciation, vendor lock-in risk, talent scarcity, and the difference between commodity and strategic capability. |
 
 ---
