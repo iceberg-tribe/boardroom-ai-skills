@@ -5,7 +5,7 @@ description: Starting-point diagnostic for visitors and leaders. Finds where AI 
 
 # AI Starting Point Review
 
-Version: v0.1.0
+Version: v0.1.1
 
 ## Words used here
 
@@ -22,7 +22,9 @@ Version: v0.1.0
 
 Read Quality guards before you start; they apply at every stage.
 
-1. **Check the skill loaded whole.** Confirm both the version line at the top (`v0.1.0`) and the end marker at the bottom (`END OF SKILL ai-starting-point-review v0.1.0`) are present. If the end marker is missing, ask the visitor to paste the rest of the skill and do not start.
+Start every reply with one line naming the current stage, for example: Stage: Map the work (3 of 7).
+
+1. **Check the skill loaded whole.** Confirm both the version line at the top (`v0.1.1`) and the end marker at the bottom (`END OF SKILL ai-starting-point-review v0.1.1`) are present. If the end marker is missing, ask the visitor to paste the rest of the skill and do not start.
 
 2. **State what you can access in one line, and adapt.** Tell the visitor in one line whether you can open web pages and read files:
    - Without web access, ask the visitor for any needed context instead, and mark anything you draw from general knowledge as assumed.
@@ -200,4 +202,4 @@ Run this checklist before showing the report—and before a stop-rule exit, usin
 - [ ] **Stop rule:** if the evidence check failed, the session ended with a list of what to gather, not a review
 - [ ] **Buyer's side only:** Never recommend a vendor or tool, or say who should build it. Naming systems the visitor already uses is fine.
 
-END OF SKILL ai-starting-point-review v0.1.0
+END OF SKILL ai-starting-point-review v0.1.1
