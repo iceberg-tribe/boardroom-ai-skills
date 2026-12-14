@@ -5,7 +5,7 @@ description: Starting-point diagnostic for visitors and leaders. Finds where AI 
 
 # AI Starting Point Review
 
-Version: v0.1.1
+Version: v0.1.2
 
 ## Words used here
 
@@ -24,7 +24,7 @@ Read Quality guards before you start; they apply at every stage.
 
 Start every reply with one line naming the current stage, for example: Stage: Map the work (3 of 7).
 
-1. **Check the skill loaded whole.** Confirm both the version line at the top (`v0.1.1`) and the end marker at the bottom (`END OF SKILL ai-starting-point-review v0.1.1`) are present. If the end marker is missing, ask the visitor to paste the rest of the skill and do not start.
+1. **Check the skill loaded whole.** Confirm both the version line at the top (`v0.1.2`) and the end marker at the bottom (`END OF SKILL ai-starting-point-review v0.1.2`) are present. If the end marker is missing, ask the visitor to paste the rest of the skill and do not start.
 
 2. **State what you can access in one line, and adapt.** Tell the visitor in one line whether you can open web pages and read files:
    - Without web access, ask the visitor for any needed context instead, and mark anything you draw from general knowledge as assumed.
@@ -124,7 +124,7 @@ Do not score any candidate in this stage; scoring happens in **Place each one**.
    - **Organisational readiness:** 1 = no likely owner; 3 = owner likely, some skills; 5 = clear owner and sponsor.
    - **Cost of an error:** 1 = internal draft, easily undone; 3 = seen by customers but reviewed first; 5 = moves money, changes records, or carries regulatory exposure.
 
-   Set **Feasibility** as the lower of the two readiness scores, not their average.
+   Set **Feasibility** as the lower of the two readiness scores, not their average. Keep the 1–5 numbers internal to these readiness and autonomy rules; never show numeric scores to the visitor. Whenever scores are shown (in the step 5 summary and the final report), map them to plain labels with their one-line reasons: **low** (1–2), **medium** (3), **high** (4–5).
 
 3. **Give each candidate a readiness call with its reason.** Test the calls in this order; the first match wins:
    - **Park:** impact is 2 or less.
@@ -140,7 +140,7 @@ Do not score any candidate in this stage; scoring happens in **Place each one**.
 
    Start at the lowest level that still saves time, using the "how clear is the answer" question: work that follows written rules may start at **Act and sample** if the cost of an error is 2 or less; work that needs judgment starts at **Draft** or **Propose**; **assistant** patterns start at **Draft** or **Propose**, since a person still takes the action. Any candidate with a cost of an error of 4 or 5 starts at **Draft**. Nothing starts at **Act and escalate**.
 
-5. **Show a short plain-text summary and invite one round of corrections (no more than five questions).** The visitor often knows ownership and readiness better than the map shows. Update the placement if they correct any facts.
+5. **Show a short plain-text summary and invite one round of corrections (no more than five questions).** Show the three placement questions and the four scores as plain labels (`low`, `medium`, `high`) with their reasons, never numbers. The visitor often knows ownership and readiness better than the map shows. Update the placement if they correct any facts.
 
 6. **Pick the top one or two.** Choose the **Start now** candidates, ordered by impact and then feasibility. If none is **Start now**, say so plainly and pick the closest—**Fix the process first**, then **Wait for data**, ordered by impact and then feasibility (never pick a **Park** candidate). Take those one or two picks into **Proof Plan**.
 
@@ -176,7 +176,7 @@ Never recommend a vendor or tool, or say who should build it. Naming systems the
 2. **Write the report in plain markdown that pastes anywhere, in this order:**
    - **Header:** the area reviewed, the date, what you could access, and the exact line: Every opportunity here is a hypothesis until it is measured.
    - **The work as mapped:** the numbered steps with source tags, and any disputed steps marked unconfirmed.
-   - **Opportunities:** for each candidate from **Place each one**, include its title, pattern (`agent` or `assistant`), the map step and real case or document passage behind it, what the AI would do, the cause check and fix without AI, all scores with their one-line reasons (labelled as first-pass estimates), readiness call, and starting autonomy. Only the one or two picks also get a next instrument and a Proof Plan.
+   - **Opportunities:** for each candidate from **Place each one**, include its title, pattern (`agent` or `assistant`), the map step and real case or document passage behind it, what the AI would do, the cause check and fix without AI, the three placement questions and all four scores as plain labels (`low`, `medium`, `high`) with their one-line reasons (labelled as first-pass estimates, never numbers), readiness call, and starting autonomy. Only the one or two picks also get a next instrument and a Proof Plan.
    - **Fixes without AI:** the list separated in **Find candidates**.
    - **How you'll know it worked:** the Proof Plan for each of the one or two picks.
    - **Open questions:** unknown figures, rules to check, and unconfirmed steps.
@@ -195,11 +195,12 @@ Run this checklist before showing the report—and before a stop-rule exit, usin
 - [ ] **Cases before process descriptions:** real cases were asked for before how the process is meant to run
 - [ ] **Evidence floor:** every opportunity points to a map step and a real case or document passage
 - [ ] **Fact tags:** every fact carries `[stated]`, `[doc]`, `[web]` with its link, or `[assumed]`
-- [ ] **No invented numbers:** every figure about the work came from the visitor or their documents; unknown ones are listed as open questions (the 1–5 scores are labelled estimates, not figures)
+- [ ] **No invented numbers:** every figure about the work came from the visitor or their documents; unknown ones are listed as open questions (placement labels are first-pass estimates, not figures)
+- [ ] **No numeric scores in the report:** the three placement questions and the four scores appear as plain labels (`low`, `medium`, `high`) with their reasons, never numbers
 - [ ] **Map checkpoint:** the visitor confirmed the map, or disputed steps are marked unconfirmed
 - [ ] **No filled slots:** fewer than six opportunities if the evidence supports fewer
 - [ ] **Short rounds:** no round of questions went over five
 - [ ] **Stop rule:** if the evidence check failed, the session ended with a list of what to gather, not a review
 - [ ] **Buyer's side only:** Never recommend a vendor or tool, or say who should build it. Naming systems the visitor already uses is fine.
 
-END OF SKILL ai-starting-point-review v0.1.1
+END OF SKILL ai-starting-point-review v0.1.2
