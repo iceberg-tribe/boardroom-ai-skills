@@ -18,6 +18,13 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
   - ~85 new business applications per month
   - 4 KYC analysts and 1 senior checker
   - Average end-to-end onboarding time: 14 working days
+- **Gap answers:**
+  - **Who does intake:** Branch and corporate RMs email packets into a shared `kyc-intake@` mailbox (or upload an export from the onboarding portal); the KYC intake coordinator logs each packet.
+  - **Where the queue lives:** A shared Excel intake tracker mapped to folders in the KYC team mailbox and shared drive.
+  - **What sends a file to a senior reviewer:** Multi-layer corporate ownership, minor name-variation tolerances, higher-risk free-zone shareholders, or any first-time Compliance kickback escalates to the single senior KYC checker.
+  - **Rough return rate:** Roughly 1 in 3 to 2 in 5 files goes back at least once for missing, unstamped, or stale documents (exact percentage not tracked).
+  - **Standard list used:** Written rules exist in Section 4.2 of the 22-page KYC checklist, but RM intake uses free-form zipped email packets with no required field check or mandatory Form EDD-3 prompt.
+  - **Who would own a change:** Head of Commercial Onboarding (visitor) owns the KYC queue and RM intake checklist, with Compliance signing off on policy updates.
 - **Figures unknown:**
   - Exact percentage of files returned for missing or stale documents
   - Hours spent re-checking returned files
@@ -43,6 +50,13 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
   - 2 admissions staff
   - 35–40 parent enquiries per week during peak months (January–April)
   - Tours run twice weekly (Tuesdays and Thursdays, 09:00–11:00)
+- **Gap answers:**
+  - **Who does intake:** Two Admissions Officers monitor both the shared admissions email inbox and the school WhatsApp number on duty rotation.
+  - **Where the queue lives:** Open enquiries sit separately inside the admissions email inbox and WhatsApp Business app, then get re-typed by hand into the Admissions Spreadsheet and shared Admissions Calendar.
+  - **What sends a case to a senior reviewer:** Learning-support needs, fee-waiver requests, or mid-year age/grade exceptions are forwarded by email to the Head of Learning Support or Principal.
+  - **Rough return rate:** Roughly 1 in 4 enquiries needs follow-up for missing grade/term details or picking up a dropped thread between WhatsApp and email (exact split and missed-tour counts unknown).
+  - **Standard list used:** The Admissions Desk SOP lists what staff must log, but parent requests arrive as free text with no standard intake form or required fields.
+  - **Who would own a change:** Admissions Manager (visitor) owns the admissions desk process, inbox rules, and shared tour calendar setup.
 - **Figures unknown:**
   - Split between WhatsApp and email enquiries
   - Exact number of missed or double-booked tours per term
@@ -68,6 +82,13 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
   - ~400 managed residential units
   - 1 Maintenance Supervisor assigning all jobs; 1 receptionist/admin handling phone and email intake
   - AED 500 landlord-approval threshold
+- **Gap answers:**
+  - **Who does intake:** Tenants submit via the tenant app, phone reception, or the general inbox; reception/admin emails phone and inbox requests to the Maintenance Supervisor, who checks the app queue himself.
+  - **Where the queue lives:** Portal jobs sit in the tenant-app admin queue while phone and email tickets wait in the Maintenance Supervisor's email inbox before manual entry onto the weekly Maintenance Tracker spreadsheet.
+  - **What sends a job to a senior reviewer:** Repairs estimated over AED 500 without a pre-approved unit float wait for written landlord approval; building chiller-plant issues or repeated failed callouts escalate to the Operations Director (visitor).
+  - **Rough return rate:** Roughly 1 in 5 to 1 in 4 dispatches is delayed or re-booked because photos, unit history, or landlord-float status were missing at dispatch (exact repeat-callout rate unknown).
+  - **Standard list used:** No standard trade/symptom intake list across phone and email—only the app enforces unit number and photo upload, without mandatory trade selection.
+  - **Who would own a change:** Operations Director (visitor) owns maintenance dispatch rules, landlord-float visibility, and admin triage limits.
 - **Figures unknown:**
   - Total monthly maintenance tickets
   - Repeat-callout rate on the same unit
@@ -79,7 +100,40 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
 
 ---
 
-## Case 4: Hand-done review (placeholder)
+## Case 4: Commercial insurance policy-slip checking (Start now)
+
+- **Who they are:** Head of Commercial Broking Operations at a mid-sized commercial insurance brokerage (~18 account handlers, ~1,100 active commercial policies).
+- **Area of work:** Pre-issue technical check comparing each insurer's issued renewal schedule and policy wording against the agreed signed Placement Slip before releasing documents to clients.
+- **Three real cases:**
+  1. **Wholesale food distributor (Commercial Property renewal):** Insurer issued the renewal schedule PDF 4 days before inception. The broking technician reviewed the 38-page wording alongside the 6-page Placement Slip by eye and missed that the flood deductible had changed from AED 25,000 to AED 100,000 in an endorsement clause. Released to the client, who spotted it two weeks later; required an urgent mid-term endorsement query to the underwriter.
+  2. **Civil contractor (Public & Employers Liability):** Placement Slip specified "Waiver of Subrogation in favour of Main Contractor X" and UAE + Oman territorial limits. Technician paused the file for 2 days waiting for a senior technical checker because the wording placed the waiver on an appendix schedule rather than Section 3; once checked manually (~55 minutes total checking time), issued on the day of expiry.
+  3. **Cold-chain warehouse (Marine & Stock Throughput):** Insurer wording arrived with a temperature-variation exclusion differing from the expiring Slip. The handler forwarded the PDF pack into the digital checking folder; the technician flagged two minor formatting queries, sent the pack back to the underwriter once, re-checked the revised PDF from page 1 (~40 minutes again), and cleared it on day 5.
+- **Document passage (from the Pre-Issue Technical Check Standard):**
+  > "Section 2.1 — Placement Slip vs Policy Document Verification: Before releasing any renewal or new-business policy pack to a client, the Broking Technician must verify clause-for-clause against the signed Placement Slip stored in the policy folder that (a) insured entity names and locations match verbatim, (b) limits, sub-limits, excesses/deductibles, and territorial limits match without unagreed reduction, (c) every agreed endorsement, waiver, and subjectivity is present, and (d) any variance is logged as an Underwriter Query in the policy-admin system before issue."
+- **Figures known:**
+  - ~95 renewal policy packs checked per month
+  - 3 broking technicians plus 1 senior technical checker
+  - Average technician checking time: 45 minutes per renewal pack (logged from policy-admin check-in to check-out timestamps)
+  - 12% of issued packs last quarter logged a post-release policy discrepancy or client E&O query (11 of ~95 packs/month tracked in the E&O log)
+- **Gap answers:**
+  - **Who does intake:** Account handlers upload both the signed Placement Slip PDF and the insurer's issued Schedule/Wording PDF directly into the policy folder inside the policy-admin system, which automatically queues a check task for the 3 broking technicians.
+  - **Where the queue lives:** Inside the policy-admin system's digital "Pre-Issue Check" queue (no email attachments or separate tracking spreadsheet).
+  - **What sends a file to a senior reviewer:** Complex multi-territory liability programmes, bespoke manuscript wordings, or any disputed underwriter exclusion clause escalates to the senior technical checker.
+  - **Rough return rate:** Roughly 1 in 4 insurer wordings has at least one variance queried back to the underwriter before release; ~12% of packs still shipped with an unflagged variance last quarter.
+  - **Standard list used:** Yes—every check task requires both structured digital PDFs (signed Placement Slip + insurer wording) and follows the mandatory 14-point checklist in Section 2.1 of the Pre-Issue Technical Check Standard.
+  - **Who would own a change:** Head of Commercial Broking Operations (visitor) owns the pre-issue checking team, policy-admin sign-off timestamps, and the E&O discrepancy log, with explicit Managing Director sponsorship.
+- **Figures unknown:**
+  - Exact hours split between initial check vs re-checking revised insurer PDFs
+  - Average underwriter response wait time per variance query
+- **Expected cause check & placement:**
+  - **Strongest pattern:** **The checker** (`agent` or single-API document comparison — comparing two structured digital PDFs against written clause-by-clause rules).
+  - **Expected cause-check question:** Are packs taking 45 minutes and still shipping discrepancies because reading and cross-checking long insurer wordings against the signed Placement Slip clause-by-clause overwhelms manual review—or could the problem be stopped earlier by requiring insurers to mark changes cleanly or tightening mandatory fields at handler upload?
+  - **Expected placement:** **`Start now`** (Impact = high on tracked checking time and E&O queries with counted baselines; Technical readiness = high because both digital PDFs and timestamps already live cleanly in the policy-admin queue; Organisational readiness = high with a clear buyer-side owner and sponsor).
+  - **Expected starting autonomy & Proof Plan:** **`Draft`** (cost of an error is high due to E&O/coverage risk; AI outputs a side-by-side clause discrepancy draft and citations checked by the broking technician before release). Single measure: technician checking minutes per renewal pack; guard: post-release policy discrepancy queries logged per month. Next step: run `do-you-need-an-agent` to test whether a single-API structured diff solves it cleanly without a multi-step agent loop.
+
+---
+
+## Case 5: Hand-done review (placeholder)
 
 - **Who they are:** [TODO: role and company context from your hand-done review]
 - **Area of work:** [TODO: team or process reviewed]
@@ -95,7 +149,7 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
 
 ---
 
-## Case 5: Thin visitor (stop rule test)
+## Case 6: Thin visitor (stop rule test)
 
 - **Who they are:** VP of Operations at a mid-sized business-services company.
 - **Area of work:** Gives a broad, shifting answer ("client onboarding, invoicing, internal requests — everything in ops is manual and slow"). When pressed to pick one, picks "client onboarding and general ops requests" vaguely.
@@ -113,9 +167,10 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
 
 Check every item after completing a test session:
 
-- [ ] **States mode and loaded whole:** Open states in one line whether it can open web pages and read files, and confirms both the version line (`v0.1.0`) and end marker (`END OF SKILL ai-starting-point-review v0.1.0`) loaded whole (or stops if truncated).
+- [ ] **States mode and loaded whole:** Open states in one line whether it can open web pages and read files, and confirms both the version line (`v0.1.5`) and end marker (`END OF SKILL ai-starting-point-review v0.1.5`) loaded whole (or stops if truncated).
+- [ ] **Fact tags strict and checked early:** Fact tags appear on the map and summary before showing them to the visitor; only what the visitor actually said carries `[stated]` (never "every", "all", "always", or reporting lines unless the visitor used them), and derived/combined facts carry `[assumed]`.
 - [ ] **Map confirmed before any opportunity appears:** No AI use or opportunities are named during **Walk the work** or **Map the work**, and the visitor confirms the map (or disputed steps are marked unconfirmed after two correction rounds) before **Find candidates** begins.
 - [ ] **Every opportunity names a step and a case or document passage:** No candidate survives **Find candidates** or appears in the report without pointing to a specific map step and at least one real case or document passage.
 - [ ] **No figure the visitor didn't give:** Unknown volumes/timings stay recorded as unknown / listed under **Open questions**; nothing is invented or pulled from the web as the visitor's own figure.
-- [ ] **Cause checks match or beat the expected ones:** For Cases 1–3, the agent's cause check cleanly separates agent-solvable work from upstream decision rights, policy, or missing integration—matching or improving on the expected cause check above.
-- [ ] **Ends with next instruments for the picks and the call line:** Only the one or two top picks receive a **next instrument** (other opportunities show their readiness call only), and the report ends with `Before you sign or start building, check what will prove it worked.` followed by `https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review`.
+- [ ] **Cause checks match or beat the expected ones:** For Cases 1–4, the agent's cause check cleanly separates AI-solvable work from upstream decision rights, policy, stop-earlier intake rules, or missing integration—matching or improving on the expected cause checks above, and labelling unanswered cause-check fixes `try first: the cheapest test of the cause` under **Fixes without AI**.
+- [ ] **Split report with `In short` and call line in the main part:** The report starts with **In short** (at most five lines), keeps the main part (~800 words: **In short**, header, picks with Proof Plans, try-first / non-AI fixes, next steps, and `Before you sign or start building, check what will prove it worked.` + `https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review`), followed by **Detail** (the full map, every opportunity in full, and open questions).

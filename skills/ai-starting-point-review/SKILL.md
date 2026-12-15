@@ -5,7 +5,7 @@ description: Starting-point diagnostic for visitors and leaders. Finds where AI 
 
 # AI Starting Point Review
 
-Version: v0.1.4
+Version: v0.1.5
 
 ## Words used here
 
@@ -24,7 +24,7 @@ Read Quality guards before you start; they apply at every stage.
 
 Start every reply with one line naming the current stage, for example: Stage: Map the work (3 of 7).
 
-1. **Check the skill loaded whole.** Confirm both the version line at the top (`v0.1.4`) and the end marker at the bottom (`END OF SKILL ai-starting-point-review v0.1.4`) are present. If the end marker is missing, ask the visitor to paste the rest of the skill and do not start.
+1. **Check the skill loaded whole.** Confirm both the version line at the top (`v0.1.5`) and the end marker at the bottom (`END OF SKILL ai-starting-point-review v0.1.5`) are present. If the end marker is missing, ask the visitor to paste the rest of the skill and do not start.
 
 2. **State what you can access in one line, and adapt.** Tell the visitor in one line whether you can open web pages and read files:
    - Without web access, ask the visitor for any needed context instead, and mark anything you draw from general knowledge as assumed.
@@ -50,7 +50,7 @@ Work in rounds of no more than five questions, with each question tied to someth
 
 4. **Use web pages only to sharpen questions.** If you can open web pages, you may read the visitor's public pages or a regulator's page to sharpen your questions, and cite each link you use. Never use figures from the web as figures for their work.
 
-5. **Track every fact's source.** Note every fact with its source: stated by the visitor, from their document, from a cited web page, or assumed (including any fact reached by combining two others).
+5. **Track every fact's source.** Note every fact with its source: stated by the visitor, from their document, from a cited web page, or assumed. Tag only what the visitor said as `[stated]`—you must be able to point to their exact words; never carry over "every", "all", "always", or reporting lines under `[stated]` unless the visitor used them. Any inference, including a fact reached by combining two others, is `[assumed]`.
 
 6. **Check the evidence.** Check what you have gathered as soon as the evidence is in, and no later than after round two. Continue to **Map the work** only if you have at least three real cases or one document passage. Otherwise, give the visitor a short list of what to gather—which cases, which documents, and who to ask—and end the session there.
 
@@ -66,11 +66,11 @@ Do not name any opportunities in this stage.
    - Where work gets redone (record as unknown if not known, rather than leaving it out)
    - Volumes, only where the visitor gave them
 
-2. **Tag every fact with its source.** Label each fact with `[stated]`, `[doc]`, `[web]` followed by its link, or `[assumed]`. Any fact reached by combining two others—not directly stated or quoted—is tagged `[assumed]`.
+2. **Tag every fact with its source.** Label each fact with `[stated]`, `[doc]`, `[web]` followed by its link, or `[assumed]`. Tag only what the visitor said as `[stated]`—you must be able to point to their words; "every", "all", "always", and reporting lines are never `[stated]` unless the visitor used them. Any fact reached by combining two others—not directly stated or quoted—is tagged `[assumed]`.
 
 3. **Anchor the real cases to the map.** Where there are real cases from **Walk the work**, mark where each got stuck or slowed directly against its step.
 
-4. **Show and check the map.** Present the map as plain text that works in any chat, and ask the visitor what is wrong or missing. Make any corrections and show the updated map again.
+4. **Show and check the map.** Run the fact-tag check before showing the map, present it as plain text that works in any chat, and ask the visitor what is wrong or missing. Make any corrections and show the updated map again.
 
 5. **Confirm before moving on.** Continue to **Find candidates** only after the visitor confirms the map. If it is still not right after two rounds of corrections, use the map as it stands, mark the disputed steps as unconfirmed, and move on.
 
@@ -140,7 +140,7 @@ Do not score any candidate in this stage; scoring happens in **Place each one**.
 
    Start at the lowest level that still saves time, using the "how clear is the answer" question: work that follows written rules may start at **Act and sample** if the cost of an error is 2 or less; work that needs judgment starts at **Draft** or **Propose**; **assistant** patterns start at **Draft** or **Propose**, since a person still takes the action. Any candidate with a cost of an error of 4 or 5 starts at **Draft**. Nothing starts at **Act and escalate**.
 
-5. **Show a short plain-text summary and invite one round of corrections (no more than five questions).** Show the three placement questions and the four scores as plain labels (`low`, `medium`, `high`) with their reasons, never numbers. The visitor often knows ownership and readiness better than the map shows. Update the placement if they correct any facts.
+5. **Show a short plain-text summary and invite one round of corrections (no more than five questions).** Run the fact-tag check before showing the summary. Show the three placement questions and the four scores as plain labels (`low`, `medium`, `high`) with their reasons, never numbers. The visitor often knows ownership and readiness better than the map shows. Update the placement if they correct any facts.
 
 6. **Pick the top one or two.** Choose the **Start now** candidates, ordered by impact and then feasibility. If none is **Start now**, say so plainly and pick the closest—**Fix the process first**, then **Wait for data**, ordered by impact, then evidence, then feasibility (never pick a **Park** candidate). Take those one or two picks into **Proof Plan**.
 
@@ -173,29 +173,34 @@ Never recommend a vendor or tool, or say who should build it. Naming systems the
    - It's already running: **Initiative Register**, then the **Internal Build Checklist** or a contract check
    - Undecided: the call
 
-2. **Write the report in plain markdown that pastes anywhere, in this order:**
+2. **Write the report in plain markdown that pastes anywhere, split into two parts in this exact order:**
+
+   **Main part (about 800 words):**
    - **In short:** at most five lines at the very top of the report stating the headline finding, top pick(s) or stop/fix-first outcome, and the immediate next step.
    - **Header:** the area reviewed, the date, what you could access, and the exact line: Every opportunity here is a hypothesis until it is measured.
-   - **The work as mapped:** the numbered steps with source tags, and any disputed steps marked unconfirmed.
-   - **Opportunities:** for each candidate from **Place each one**, include its title, pattern (`agent` or `assistant`), the map step and real case or document passage behind it, what the AI would do, the cause check and fix without AI, the three placement questions and all four scores as plain labels (`low`, `medium`, `high`) with their one-line reasons (labelled as first-pass estimates, never numbers), readiness call, and starting autonomy. Only the one or two picks also get a next instrument and a Proof Plan.
-   - **Fixes without AI:** the list separated in **Find candidates**.
-   - **How you'll know it worked:** the Proof Plan for each of the one or two picks.
-   - **Open questions:** unknown figures, rules to check, and unconfirmed steps.
+   - **The picks and how you'll know it worked:** the one or two picks from **Place each one** (title, readiness call, starting autonomy, map step and real case or document passage behind it, and next instrument) alongside their Proof Plan (**How you'll know it worked**).
+   - **Fixes without AI (try first):** the list separated in **Find candidates**, including any unanswered cause check's fix labelled `try first: the cheapest test of the cause`.
    - **Next steps:** for each pick that is an `agent` pattern, run [do-you-need-an-agent](https://advisory.icebergtribe.com/skills/do-you-need-an-agent/SKILL.md) with this report to test whether it needs an agent at all. For an `assistant`-pattern pick, say plainly that it does not need an agent to start.
+   - **The call line:** end the main part with this exact line, then the link:
+     Before you sign or start building, check what will prove it worked.  
+     https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review
 
-3. **End the report with this exact line, then the link:**
-   Before you sign or start building, check what will prove it worked.  
-   https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review
+   **Detail (after the main part):**
+   - **The work as mapped:** the numbered steps with source tags, and any disputed steps marked unconfirmed.
+   - **Every opportunity in full:** for each candidate from **Place each one**, include its title, pattern (`agent` or `assistant`), the map step and real case or document passage behind it, what the AI would do, the cause check and fix without AI, the three placement questions and all four scores as plain labels (`low`, `medium`, `high`) with their one-line reasons (labelled as first-pass estimates, never numbers), readiness call, starting autonomy, and (for the picks) next instrument.
+   - **Open questions:** unknown figures, rules to check, and unconfirmed steps.
+
+3. **Keep the call line at the end of the main part.** Do not bury the call line at the bottom of **Detail**; repeat it only if helpful, keeping the primary call line at the end of the main part.
 
 4. **Offer to save the report.** If you can write files, offer to save the report as a markdown file.
 
 ## Quality guards
 
-Run this checklist before showing the report—and before a stop-rule exit, using only the checks that apply. If any check fails, fix it first:
+Run the fact-tag check before showing any map or summary, and run this full checklist before showing the report—and before a stop-rule exit, using only the checks that apply. If any check fails, fix it first:
 
 - [ ] **Cases before process descriptions:** real cases were asked for before how the process is meant to run
 - [ ] **Evidence floor:** every opportunity points to a map step and a real case or document passage
-- [ ] **Fact tags:** every fact carries `[stated]`, `[doc]`, `[web]` with its link, or `[assumed]` (including any fact reached by combining two others)
+- [ ] **Fact tags:** every fact carries `[stated]`, `[doc]`, `[web]` with its link, or `[assumed]`; only words you can point to in what the visitor said carry `[stated]` ("every", "all", "always", and reporting lines are never `[stated]` unless the visitor used them), and any fact reached by combining two others is `[assumed]`
 - [ ] **No invented numbers:** every figure about the work came from the visitor or their documents; unknown ones are listed as open questions (placement labels are first-pass estimates, not figures)
 - [ ] **No numeric scores in the report:** the three placement questions and the four scores appear as plain labels (`low`, `medium`, `high`) with their reasons, never numbers
 - [ ] **Map checkpoint:** the visitor confirmed the map, or disputed steps are marked unconfirmed
@@ -258,4 +263,4 @@ Use this exact structure when handing over to another skill:
 | `stakeholder-translation` | Renewing | *"It renews next quarter, and nobody can show me it paid off"*; *"The vendor changed the model underneath us"*; *"how do I explain our AI strategy to the board vs my team"*; *"my investors are asking about AI"*; *"I have a regulator meeting about our AI use"*; needs to adapt one settled position to different stakeholders without changing the substance. | https://advisory.icebergtribe.com/s/stakeholders |
 | `powertalk-ai` | Board asks (any stage) | *"How do I talk about AI without sounding like I'm selling something"*; *"I don't want to bluff about AI"*; *"how do I hold my own in an AI conversation with the board"*; *"how do I respond when someone asks a question about AI I can't answer"*; preparing for a high-stakes room where claims must hold under questioning. | https://advisory.icebergtribe.com/s/powertalk |
 
-END OF SKILL ai-starting-point-review v0.1.4
+END OF SKILL ai-starting-point-review v0.1.5
