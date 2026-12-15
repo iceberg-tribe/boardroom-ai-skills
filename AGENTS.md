@@ -36,6 +36,7 @@ The Iceberg Tribe advisory site pulls these skills at build time, pinned to a re
 
 ## Releases
 
+- Before committing a release, run `uv run --no-project python scripts/build_release.py` to insert `shared/routing.md` into every `skills/*/SKILL.md` just before its end marker.
 - Changes reach the site only through a tag on `main`: `vMAJOR.MINOR`.
 - Minor: edits to a skill's content, new skills, README changes.
 - Major: a skill renamed or removed, or the layout changed.
