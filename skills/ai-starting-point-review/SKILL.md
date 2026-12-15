@@ -5,7 +5,7 @@ description: Starting-point diagnostic for visitors and leaders. Finds where AI 
 
 # AI Starting Point Review
 
-Version: v0.1.3
+Version: v0.1.4
 
 ## Words used here
 
@@ -24,7 +24,7 @@ Read Quality guards before you start; they apply at every stage.
 
 Start every reply with one line naming the current stage, for example: Stage: Map the work (3 of 7).
 
-1. **Check the skill loaded whole.** Confirm both the version line at the top (`v0.1.3`) and the end marker at the bottom (`END OF SKILL ai-starting-point-review v0.1.3`) are present. If the end marker is missing, ask the visitor to paste the rest of the skill and do not start.
+1. **Check the skill loaded whole.** Confirm both the version line at the top (`v0.1.4`) and the end marker at the bottom (`END OF SKILL ai-starting-point-review v0.1.4`) are present. If the end marker is missing, ask the visitor to paste the rest of the skill and do not start.
 
 2. **State what you can access in one line, and adapt.** Tell the visitor in one line whether you can open web pages and read files:
    - Without web access, ask the visitor for any needed context instead, and mark anything you draw from general knowledge as assumed.
@@ -50,7 +50,7 @@ Work in rounds of no more than five questions, with each question tied to someth
 
 4. **Use web pages only to sharpen questions.** If you can open web pages, you may read the visitor's public pages or a regulator's page to sharpen your questions, and cite each link you use. Never use figures from the web as figures for their work.
 
-5. **Track every fact's source.** Note every fact with its source: stated by the visitor, from their document, from a cited web page, or assumed.
+5. **Track every fact's source.** Note every fact with its source: stated by the visitor, from their document, from a cited web page, or assumed (including any fact reached by combining two others).
 
 6. **Check the evidence.** Check what you have gathered as soon as the evidence is in, and no later than after round two. Continue to **Map the work** only if you have at least three real cases or one document passage. Otherwise, give the visitor a short list of what to gather—which cases, which documents, and who to ask—and end the session there.
 
@@ -66,7 +66,7 @@ Do not name any opportunities in this stage.
    - Where work gets redone (record as unknown if not known, rather than leaving it out)
    - Volumes, only where the visitor gave them
 
-2. **Tag every fact with its source.** Label each fact with `[stated]`, `[doc]`, `[web]` followed by its link, or `[assumed]`.
+2. **Tag every fact with its source.** Label each fact with `[stated]`, `[doc]`, `[web]` followed by its link, or `[assumed]`. Any fact reached by combining two others—not directly stated or quoted—is tagged `[assumed]`.
 
 3. **Anchor the real cases to the map.** Where there are real cases from **Walk the work**, mark where each got stuck or slowed directly against its step.
 
@@ -102,12 +102,12 @@ Do not score any candidate in this stage; scoring happens in **Place each one**.
    Drop any candidate that cannot meet all three.
 
 3. **Write a cause check for each survivor.** For every remaining candidate, write:
-   - One question that tells whether the slowdown is work an agent could do, or something else—such as decision rights, policy, unwritten rules, or a missing integration
+   - One question that tells whether the slowdown is work an agent could do, or something else—such as decision rights, policy, unwritten rules, or a missing integration—and also asks whether the problem could be stopped earlier (a required field, an intake rule, or a template)
    - The fix without AI if the cause turns out to be something else
 
 4. **Check any unanswered causes with the visitor.** If the confirmed map does not answer a cause check, ask the visitor in one round of no more than five questions.
 
-5. **Separate non-AI fixes.** If a candidate's cause turns out to be wholly something else, move it onto a **Fixes without AI** list to include in the final report. If it is partly something else, keep it as a candidate (its fix stays on its own entry, and it receives **Fix the process first** in **Place each one**).
+5. **Separate non-AI fixes.** If a candidate's cause turns out to be wholly something else, move it onto a **Fixes without AI** list to include in the final report. If it is partly something else, keep it as a candidate (its fix stays on its own entry, and it receives **Fix the process first** in **Place each one**). If a cause check remains unanswered after step 4, keep the candidate on its own track (with the unanswered check under **Open questions**) and put its fix under **Fixes without AI** as `try first: the cheapest test of the cause`.
 
 6. **Cap the shortlist at six.** From the remaining candidates, keep at most six to take into **Place each one**. If more than six survive, keep the six with the most evidence behind them (real cases and document passages). Fewer is fine. Never invent candidates to fill slots, and never require a set number of agent patterns.
 
@@ -142,7 +142,7 @@ Do not score any candidate in this stage; scoring happens in **Place each one**.
 
 5. **Show a short plain-text summary and invite one round of corrections (no more than five questions).** Show the three placement questions and the four scores as plain labels (`low`, `medium`, `high`) with their reasons, never numbers. The visitor often knows ownership and readiness better than the map shows. Update the placement if they correct any facts.
 
-6. **Pick the top one or two.** Choose the **Start now** candidates, ordered by impact and then feasibility. If none is **Start now**, say so plainly and pick the closest—**Fix the process first**, then **Wait for data**, ordered by impact and then feasibility (never pick a **Park** candidate). Take those one or two picks into **Proof Plan**.
+6. **Pick the top one or two.** Choose the **Start now** candidates, ordered by impact and then feasibility. If none is **Start now**, say so plainly and pick the closest—**Fix the process first**, then **Wait for data**, ordered by impact, then evidence, then feasibility (never pick a **Park** candidate). Take those one or two picks into **Proof Plan**.
 
 ## Proof Plan
 
@@ -174,6 +174,7 @@ Never recommend a vendor or tool, or say who should build it. Naming systems the
    - Undecided: the call
 
 2. **Write the report in plain markdown that pastes anywhere, in this order:**
+   - **In short:** at most five lines at the very top of the report stating the headline finding, top pick(s) or stop/fix-first outcome, and the immediate next step.
    - **Header:** the area reviewed, the date, what you could access, and the exact line: Every opportunity here is a hypothesis until it is measured.
    - **The work as mapped:** the numbered steps with source tags, and any disputed steps marked unconfirmed.
    - **Opportunities:** for each candidate from **Place each one**, include its title, pattern (`agent` or `assistant`), the map step and real case or document passage behind it, what the AI would do, the cause check and fix without AI, the three placement questions and all four scores as plain labels (`low`, `medium`, `high`) with their one-line reasons (labelled as first-pass estimates, never numbers), readiness call, and starting autonomy. Only the one or two picks also get a next instrument and a Proof Plan.
@@ -194,7 +195,7 @@ Run this checklist before showing the report—and before a stop-rule exit, usin
 
 - [ ] **Cases before process descriptions:** real cases were asked for before how the process is meant to run
 - [ ] **Evidence floor:** every opportunity points to a map step and a real case or document passage
-- [ ] **Fact tags:** every fact carries `[stated]`, `[doc]`, `[web]` with its link, or `[assumed]`
+- [ ] **Fact tags:** every fact carries `[stated]`, `[doc]`, `[web]` with its link, or `[assumed]` (including any fact reached by combining two others)
 - [ ] **No invented numbers:** every figure about the work came from the visitor or their documents; unknown ones are listed as open questions (placement labels are first-pass estimates, not figures)
 - [ ] **No numeric scores in the report:** the three placement questions and the four scores appear as plain labels (`low`, `medium`, `high`) with their reasons, never numbers
 - [ ] **Map checkpoint:** the visitor confirmed the map, or disputed steps are marked unconfirmed
@@ -214,14 +215,15 @@ Mid-conversation routing shared across all twelve skills in `boardroom-ai-skills
 ### Rule
 
 1. **On a signal, finish the current question.** Do not interrupt the current step or abandon an unanswered question mid-turn.
-2. **Offer the switch in one line.** Name the matching skill and why it fits in a single sentence, and ask if the visitor wants to switch. Never switch without their agreement.
-3. **Switch only if the visitor agrees.** If they prefer to stay where they are, continue the current skill and note the signal under open questions or next steps.
-4. **Always write the handover note before switching.** Write the **Handover note** below before loading or moving to the next skill, so the visitor can carry it across (or keep it visible in the same thread).
-5. **Receive without repeating.** The receiving skill reads the handover note first and does not ask again for facts, cases, documents, or map steps the note already holds.
-6. **Load the skill in this order** (using its short link from the table below):
-   1. Open the link yourself if you can, and continue from the handover note.
-   2. Otherwise, show the link and ask the visitor to paste it back so you can open it.
-   3. If that fails, ask the visitor to download or copy the page and attach or paste it into the chat, then continue from the handover note.
+2. **Tell close matches apart first.** If a signal fits more than one skill, ask one short question to tell them apart (for example: has a demo or proposal happened, is it already live, or is it a build-or-buy choice) before offering a switch.
+3. **Offer the switch in one line.** Name the matching skill and why it fits in a single sentence, and ask if the visitor wants to switch. Never switch without their agreement.
+4. **Switch only if the visitor agrees.** If they prefer to stay where they are, continue the current skill and note the signal under open questions or next steps.
+5. **Always write the handover note before switching.** Write the **Handover note** below before loading or moving to the next skill, so the visitor can carry it across (or keep it visible in the same thread).
+6. **Receive without repeating.** The receiving skill reads the handover note first and does not ask again for facts, cases, documents, or map steps the note already holds.
+7. **Load the skill in this order** (using its short link from the table below), and **confirm the end marker (`END OF SKILL <name> <version>`) after loading** (if it is missing, ask the visitor to supply the rest before continuing):
+   1. Open the link yourself if you can, confirm the end marker, and continue from the handover note.
+   2. Otherwise, show the link and ask the visitor to paste it back so you can open it, then confirm the end marker.
+   3. If that fails, ask the visitor to download or copy the page and attach or paste it into the chat, then confirm the end marker and continue from the handover note.
 
 *(Do not offer a switch to the skill already running.)*
 
@@ -256,4 +258,4 @@ Use this exact structure when handing over to another skill:
 | `stakeholder-translation` | Renewing | *"It renews next quarter, and nobody can show me it paid off"*; *"The vendor changed the model underneath us"*; *"how do I explain our AI strategy to the board vs my team"*; *"my investors are asking about AI"*; *"I have a regulator meeting about our AI use"*; needs to adapt one settled position to different stakeholders without changing the substance. | https://advisory.icebergtribe.com/s/stakeholders |
 | `powertalk-ai` | Board asks (any stage) | *"How do I talk about AI without sounding like I'm selling something"*; *"I don't want to bluff about AI"*; *"how do I hold my own in an AI conversation with the board"*; *"how do I respond when someone asks a question about AI I can't answer"*; preparing for a high-stakes room where claims must hold under questioning. | https://advisory.icebergtribe.com/s/powertalk |
 
-END OF SKILL ai-starting-point-review v0.1.3
+END OF SKILL ai-starting-point-review v0.1.4

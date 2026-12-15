@@ -5,6 +5,8 @@ description: Structure a read of an organisation's actual AI readiness, separate
 
 # AI Readiness Read
 
+Version: v0.1.0
+
 Your organisation's stated AI readiness and its actual AI readiness are two different numbers.
 
 The gap between them is structural, not deceptive. Teams under pressure to show progress have every incentive to present optimistic pictures. Tools adoption is visible; workflow change is not. Pilots get announced; quiet failures get absorbed. The executive at the top of this information structure receives a systematically distorted picture.
@@ -149,14 +151,15 @@ Mid-conversation routing shared across all twelve skills in `boardroom-ai-skills
 ### Rule
 
 1. **On a signal, finish the current question.** Do not interrupt the current step or abandon an unanswered question mid-turn.
-2. **Offer the switch in one line.** Name the matching skill and why it fits in a single sentence, and ask if the visitor wants to switch. Never switch without their agreement.
-3. **Switch only if the visitor agrees.** If they prefer to stay where they are, continue the current skill and note the signal under open questions or next steps.
-4. **Always write the handover note before switching.** Write the **Handover note** below before loading or moving to the next skill, so the visitor can carry it across (or keep it visible in the same thread).
-5. **Receive without repeating.** The receiving skill reads the handover note first and does not ask again for facts, cases, documents, or map steps the note already holds.
-6. **Load the skill in this order** (using its short link from the table below):
-   1. Open the link yourself if you can, and continue from the handover note.
-   2. Otherwise, show the link and ask the visitor to paste it back so you can open it.
-   3. If that fails, ask the visitor to download or copy the page and attach or paste it into the chat, then continue from the handover note.
+2. **Tell close matches apart first.** If a signal fits more than one skill, ask one short question to tell them apart (for example: has a demo or proposal happened, is it already live, or is it a build-or-buy choice) before offering a switch.
+3. **Offer the switch in one line.** Name the matching skill and why it fits in a single sentence, and ask if the visitor wants to switch. Never switch without their agreement.
+4. **Switch only if the visitor agrees.** If they prefer to stay where they are, continue the current skill and note the signal under open questions or next steps.
+5. **Always write the handover note before switching.** Write the **Handover note** below before loading or moving to the next skill, so the visitor can carry it across (or keep it visible in the same thread).
+6. **Receive without repeating.** The receiving skill reads the handover note first and does not ask again for facts, cases, documents, or map steps the note already holds.
+7. **Load the skill in this order** (using its short link from the table below), and **confirm the end marker (`END OF SKILL <name> <version>`) after loading** (if it is missing, ask the visitor to supply the rest before continuing):
+   1. Open the link yourself if you can, confirm the end marker, and continue from the handover note.
+   2. Otherwise, show the link and ask the visitor to paste it back so you can open it, then confirm the end marker.
+   3. If that fails, ask the visitor to download or copy the page and attach or paste it into the chat, then confirm the end marker and continue from the handover note.
 
 *(Do not offer a switch to the skill already running.)*
 
@@ -190,3 +193,5 @@ Use this exact structure when handing over to another skill:
 | `board-narrative` | Renewing · Board asks (any stage) | *"It renews next quarter, and nobody can show me it paid off"*; *"Our system has run for a year. The board asks whether it works, and the only answer comes from the team that built it"*; *"I need to present our AI strategy to the board"*; *"investor meeting on AI"*; *"it's already live"* and leadership needs an honest account for the board or investors. | https://advisory.icebergtribe.com/s/board |
 | `stakeholder-translation` | Renewing | *"It renews next quarter, and nobody can show me it paid off"*; *"The vendor changed the model underneath us"*; *"how do I explain our AI strategy to the board vs my team"*; *"my investors are asking about AI"*; *"I have a regulator meeting about our AI use"*; needs to adapt one settled position to different stakeholders without changing the substance. | https://advisory.icebergtribe.com/s/stakeholders |
 | `powertalk-ai` | Board asks (any stage) | *"How do I talk about AI without sounding like I'm selling something"*; *"I don't want to bluff about AI"*; *"how do I hold my own in an AI conversation with the board"*; *"how do I respond when someone asks a question about AI I can't answer"*; preparing for a high-stakes room where claims must hold under questioning. | https://advisory.icebergtribe.com/s/powertalk |
+
+END OF SKILL ai-readiness-read v0.1.0

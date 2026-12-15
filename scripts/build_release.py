@@ -1,4 +1,4 @@
-"""Insert shared/routing.md into every skill's SKILL.md before its end marker."""
+"""Insert shared/routing.md into every skill's SKILL.md just before its end marker."""
 
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ ROUTING_PATH = ROOT / "shared" / "routing.md"
 SKILLS_DIR = ROOT / "skills"
 END_MARKER_RE = re.compile(r"(?:\r?\n)+(END OF SKILL [^\r\n]+)\s*$")
 EXISTING_ROUTING_RE = re.compile(r"(?:\r?\n)+(?:---\r?\n+)?## Routing\r?\n.*$", re.DOTALL)
+VERSION_RE = re.compile(r"^Version:\s*(v\d+\.\d+\.\d+)\s*$", re.MULTILINE)
 
 
 def render_routing_section(raw: str) -> str:
@@ -30,25 +31,21 @@ def render_routing_section(raw: str) -> str:
 
 
 def update_skill(skill_path: Path, routing_section: str) -> bool:
-    """Insert or refresh the ## Routing section in one SKILL.md file."""
+    """Insert or refresh the ## Routing section and synced end marker in one SKILL.md file."""
     original = skill_path.read_text(encoding="utf-8")
     newline = "\r\n" if "\r\n" in original else "\n"
+    skill_name = skill_path.parent.name
 
-    end_marker: str | None = None
-    body = original
-    marker_match = END_MARKER_RE.search(body)
-    if marker_match:
-        end_marker = marker_match.group(1)
-        body = body[: marker_match.start()]
+    version_match = VERSION_RE.search(original)
+    if not version_match:
+        raise ValueError(f"{skill_path} is missing a top-level 'Version: vX.Y.Z' line")
+    end_marker = f"END OF SKILL {skill_name} {version_match.group(1)}"
 
+    body = END_MARKER_RE.sub("", original)
     body = EXISTING_ROUTING_RE.sub("", body).rstrip()
     rendered = routing_section.replace("\n", newline)
 
-    parts = [body, f"---{newline}{newline}{rendered}"]
-    if end_marker is not None:
-        parts.append(end_marker)
-
-    updated = f"{newline}{newline}".join(parts) + newline
+    updated = f"{newline}{newline}".join([body, f"---{newline}{newline}{rendered}", end_marker]) + newline
     if updated == original:
         return False
 
