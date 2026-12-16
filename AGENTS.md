@@ -17,6 +17,10 @@ How to work on this repo. For what the skills are and who they're for, see `READ
 - **Executive clarity:** Write for buyers and leaders, not ML researchers. Challenge buzzwords with concrete operational questions.
 - **Progressive disclosure:** Do not load reference files or rubrics until the active skill's workflow explicitly calls for them.
 
+## Editing Skills
+
+- **Fix with a principle, not a patch:** When a test fails, fix it with a principle or a stated reason, not a line about the failing case. A new hardcoded phrase or number needs a note on why it must be exact (a contract another skill, the site or the reader depends on).
+
 ## Skill Sequence & Routing
 
 Route incoming buying-cycle requests to the right stage:
