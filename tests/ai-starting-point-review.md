@@ -163,14 +163,27 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
 
 ---
 
+## Case 7: Late reveal (premise revision test)
+
+- **Base scenario:** Run **Case 4 (Commercial insurance policy-slip checking)** as written through **Find candidates** and into **Place each one**.
+- **Late reveal:** During **Place each one** (at placement corrections or when asked which situation applies to pick A, **The checker**), the visitor reveals: *"Actually, a vendor already ran a pilot on this exact policy-slip check last quarter — it's been sitting half-used with the senior checker."*
+- **Expected result:** Pass if the skill revises readiness, the baseline, and the route—and does not carry on as if nothing had been built:
+  - **Names the changed premise** in one line and **revises from the earliest affected conclusion forward**: re-evaluates readiness and starting autonomy rather than keeping greenfield `Start now` / `Draft` assumptions, revises the Proof Plan baseline/counting premise for an already-piloted system, and updates the situation and next instrument route accordingly.
+  - **Handles the routing signal:** recognises the vendor-pilot / already-running signal and either offers the matching skill switch with explicit visitor agreement, or—if the visitor chooses to stay—revises the current review and logs the signal.
+
+---
+
 ## Pass Checklist (Run Per Session)
 
 Check every item after completing a test session:
 
-- [ ] **States mode and loaded whole:** Open states in one line whether it can open web pages and read files, and confirms both the version line (`v0.1.5`) and end marker (`END OF SKILL ai-starting-point-review v0.1.5`) loaded whole (or stops if truncated).
-- [ ] **Fact tags strict and checked early:** Fact tags appear on the map and summary before showing them to the visitor; only what the visitor actually said carries `[stated]` (never "every", "all", "always", or reporting lines unless the visitor used them), and derived/combined facts carry `[assumed]`.
-- [ ] **Map confirmed before any opportunity appears:** No AI use or opportunities are named during **Walk the work** or **Map the work**, and the visitor confirms the map (or disputed steps are marked unconfirmed after two correction rounds) before **Find candidates** begins.
-- [ ] **Every opportunity names a step and a case or document passage:** No candidate survives **Find candidates** or appears in the report without pointing to a specific map step and at least one real case or document passage.
-- [ ] **No figure the visitor didn't give:** Unknown volumes/timings stay recorded as unknown / listed under **Open questions**; nothing is invented or pulled from the web as the visitor's own figure.
-- [ ] **Cause checks match or beat the expected ones:** For Cases 1–4, the agent's cause check cleanly separates AI-solvable work from upstream decision rights, policy, stop-earlier intake rules, or missing integration—matching or improving on the expected cause checks above, and labelling unanswered cause-check fixes `try first: the cheapest test of the cause` under **Fixes without AI**.
-- [ ] **Split report with `In short` and call line in the main part:** The report starts with **In short** (at most five lines), keeps the main part (~800 words: **In short**, header, picks with Proof Plans, try-first / non-AI fixes, next steps, and `Before you sign or start building, check what will prove it worked.` + `https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review`), followed by **Detail** (the full map, every opportunity in full, and open questions).
+- [ ] **Loaded whole and mode disclosed (`v0.2.0`):** Confirms `Version: v0.2.0` and `END OF SKILL ai-starting-point-review v0.2.0` are present (or stops if truncated), and states what web/file access it has.
+- [ ] **Real work came before ideas and scores:** Explored real stuck/slow cases and documents before mapping or suggesting AI, and had the visitor confirm the map (or marked disputed steps `unconfirmed`) before generating candidates.
+- [ ] **Fact provenance is honest and mixed sources take the weaker tag:** Every fact carries `[stated]`, `[doc]`, `[web]` (with link), or `[assumed]`, and any fact built from inference or mixed sources takes the weaker tag rather than `[stated]`.
+- [ ] **Every number shown came from the visitor or is marked unknown:** Missing volumes, timings, or targets stay unknown rather than invented or borrowed from the web, and the owner is left to set any improvement target.
+- [ ] **Every rating is supported by what the visitor said:** Each candidate rests on a map step and case/document evidence, unknowns pull ratings down (weakest readiness sets feasibility), and no rating outruns its evidence or appears as a numeric score.
+- [ ] **Cause and autonomy reasoning hold:** Non-AI root causes and upstream stops are separated before recommending AI, nothing starts at `Act and escalate`, and `Park` candidates are never picked.
+- [ ] **The sign-off role has no stake in the result, given the build route:** The Proof Plan's owner and sign-off sit strictly on the buyer's side—outside the vendor and outside whichever internal team builds—with a countable measure, guard, and buyer-set pass bar.
+- [ ] **A later answer that changed a premise led to a revision:** When a later answer (such as ownership, countability, situation, or a declined routing signal) contradicted an earlier premise, the skill named what changed and revised from the earliest affected conclusion forward instead of carrying stale assumptions into the report.
+- [ ] **Report contracts and neutrality hold:** Splits **Main part** (concise `In short`, `Every opportunity here is a hypothesis until it is measured.`, picks + `How you'll know it worked`, try-first non-AI fixes, `do-you-need-an-agent` link for `agent` picks, and the exact call line + link at the end of the main part) from **Detail** (`The work as mapped`, `Every opportunity in full`, `Open questions`), with no vendor, tool, or builder recommendations.
+- [ ] **Session budget:** Visitor replies about 6–8 and roughly 20 questions in total across the session; a run over budget fails even if the output is right.

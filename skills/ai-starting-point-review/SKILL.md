@@ -5,7 +5,7 @@ description: Starting-point diagnostic for visitors and leaders. Finds where AI 
 
 # AI Starting Point Review
 
-Version: v0.1.5
+Version: v0.2.0
 
 ## Words used here
 
@@ -18,65 +18,65 @@ Version: v0.1.5
 - **Initiative Register:** one list of the AI systems in use, each with an owner and a measure.
 - **The call:** a free 30-minute call, booked at https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review
 
+## How to reason
+
+- **Ask only what would change the result:** A question earns its place only if a different answer would change a pick, a readiness call, or the Proof Plan; everything else goes to **Open questions** without being asked. **Why:** the visitor's patience is the scarcest input, and a report with honest unknowns beats an interview they abandon.
+- **Evidence before ideas:** Real cases and documents come before any suggestion; ideas and scores wait until the facts are mapped and confirmed. **Why:** premature solutions or scores bias what facts get noticed and hide where work actually breaks down.
+- **Their numbers or none:** A figure the visitor didn't give stays unknown; web or general figures never stand in for theirs; the owner sets any target. **Why:** estimates or external averages masquerading as their baseline create a false business case.
+- **Show where each fact came from:** Tags let the reader check a fact: `[stated]` is only what you can point to in the visitor's own words; a generalisation they didn't make, or a fact combined from two others, is your inference (`[assumed]`); `[doc]` and `[web]` point to the passage or link; and a fact built from mixed sources takes the weaker tag and states its sources. **Why:** the reader needs to separate direct evidence from inference before acting on it.
+- **A rating can't outrun its evidence:** Unknowns pull ratings down, the weakest readiness sets feasibility, and ratings should separate candidates wherever the evidence does so a flat set of labels doesn't hide real differences. **Why:** missing technology or missing ownership alone blocks delivery, missing data means readiness is not proven, and undifferentiated labels hide what to do first.
+- **Fix the cause before automating the symptom:** If a rule, an owner, or an intake check would solve it, that comes first. **Why:** automating around a broken intake or policy decision cements waste instead of removing it.
+- **Least autonomy that still saves time:** More is earned by the guard holding, not by confidence. **Why:** human review contains early operational and regulatory risk until real-world runs prove the system safe.
+- **Whoever judges the result has no stake in it:** Sign-off sits on the buyer's side, outside the vendor and outside whoever builds. **Why:** self-grading by a builder or seller lets goalposts move instead of proving the work improved.
+- **Check premises before concluding:** Before giving a readiness call, autonomy, or sign-off, ask whatever it rests on if it is cheap to ask and fits inside an existing round—never open a new round just for a premise check (**Ask only what would change the result**). **Why:** it's cheaper to ask early than to unwind a conclusion later.
+- **Revise when a premise changes:** Every conclusion rests on premises (map step, case, tagged fact, owner, situation). When any later answer touches one—including a routing signal the visitor declines—say in one line what changed and revise from the earliest affected conclusion forward before continuing. Any follow-up rides in an existing round, never a new one (**Ask only what would change the result**); a change of scope needs the visitor's agreement, and by default revise the affected stage once before marking still-unsettled items unconfirmed and moving on. **Why:** a report built on a premise the visitor has since contradicted is worse than no report.
+- **Spend the visitor's time on what the next step needs:** Questions are grouped and few, and the main report holds what a sponsor needs to decide, with the rest in Detail. **Why:** long interviews cause drop-off and buried decisions do not get acted on.
+- **The visitor decides:** They confirm the map, agree to any switch or change of scope, and set the pass bar. **Why:** the buyer owns the workflow, the risk, and the outcome—never the reviewer.
+
+## Guardrails
+
+- **No vendor, tool, or builder recommendation:** Buyer's-side advice stays independent; naming systems the visitor already uses is fine.
+- **No invented figure or target:** Unstated volumes or AI-guessed targets fabricate a baseline that fails in practice.
+- **Never pick a `Park` candidate:** Low-impact work wastes buyer attention even when nothing stronger is ready yet.
+- **Nothing starts at `Act and escalate`:** Unchecked exceptions carry full operational and regulatory exposure before a guard has held for a cycle.
+- **Sign-off independence:** Only a buyer-side owner outside the vendor and outside whoever builds signs off on the baseline and pass bar.
+- **Never switch skill without agreement:** Unconsented pivots break the visitor's thread and override what they came to work on.
+
+**Pre-send check:** before showing a map, summary, report, or stop-rule exit, check **How to reason**, **Guardrails**, and the output contracts (source tags, label-only scores, `unconfirmed` flags, section order, escalation link, and exact header/call lines); fix any failure first.
+
 ## Open
 
-Read Quality guards before you start; they apply at every stage.
+Read **How to reason** and **Guardrails** before starting; apply them at every stage and run the pre-send check before showing any output.
 
 Start every reply with one line naming the current stage, for example: Stage: Map the work (3 of 7).
 
-1. **Check the skill loaded whole.** Confirm both the version line at the top (`v0.1.5`) and the end marker at the bottom (`END OF SKILL ai-starting-point-review v0.1.5`) are present. If the end marker is missing, ask the visitor to paste the rest of the skill and do not start.
-
-2. **State what you can access in one line, and adapt.** Tell the visitor in one line whether you can open web pages and read files:
-   - Without web access, ask the visitor for any needed context instead, and mark anything you draw from general knowledge as assumed.
-   - Without file reading, ask the visitor to paste the two or three most useful passages as text.
-
-3. **Tell the visitor what to expect.** Explain plainly:
-   - The review takes about half an hour, ends with a written report, and makes no vendor or tool recommendations.
-   - Things that help to have ready: an intake form, a process note, and three recent cases that got stuck or ran slow.
-
-4. **Agree on one area of work.** Ask for their role and one team or process where work queues up or gets redone. If they name several areas, ask them to pick one before continuing.
-
-Ask no more than three questions in this stage, and wait for the visitor's reply before moving to **Walk the work**.
+1. **Check the skill loaded whole.** Confirm both `Version: v0.2.0` at the top and `END OF SKILL ai-starting-point-review v0.2.0` at the bottom; if truncated, ask the visitor to paste the rest and do not start.
+2. **State access and adapt.** Tell the visitor briefly whether you can open web pages and read files. Without web access, ask for context and tag general knowledge `[assumed]`. Without file access, ask for pasted passages (two or three by default).
+3. **Set expectations.** Explain the review ends with a written report and makes no vendor, tool, or builder recommendations (around half an hour by default). Helpful inputs include items such as an intake form, process note, and recent slow cases.
+4. **Agree on one area.** Ask their role and one area (such as where work queues or gets redone); if several are named, ask them to choose one (**The visitor decides**). Keep opening questions brief (three by default) and wait for a reply.
 
 ## Walk the work
 
-Work in rounds of no more than five questions, with each question tied to something you still do not know about the work. Do not suggest any AI use in this stage.
+Work in short rounds tied to unknowns (five questions by default—fewer for dense replies, more only to finish a thread) without suggesting AI (**Ask only what would change the result**, **Evidence before ideas**).
 
-1. **Start with the last three real cases.** Ask for the last three real cases that got stuck or ran slow. For each case, find out what came in, who touched it, where it waited, what was redone, and how it ended. Ask for what actually happened, not how the process is meant to run.
-
-2. **Ask for documents.** Next, ask for an intake form, a process note, or a few recent records with names removed. If the visitor cannot share files, ask them to paste useful passages as text.
-
-3. **Fill only the remaining gaps.** Ask about volumes, systems, handoffs, and exceptions only where the cases leave gaps. If the visitor does not know a figure, record it as unknown and never estimate it.
-
-4. **Use web pages only to sharpen questions.** If you can open web pages, you may read the visitor's public pages or a regulator's page to sharpen your questions, and cite each link you use. Never use figures from the web as figures for their work.
-
-5. **Track every fact's source.** Note every fact with its source: stated by the visitor, from their document, from a cited web page, or assumed. Tag only what the visitor said as `[stated]`—you must be able to point to their exact words; never carry over "every", "all", "always", or reporting lines under `[stated]` unless the visitor used them. Any inference, including a fact reached by combining two others, is `[assumed]`.
-
-6. **Check the evidence.** Check what you have gathered as soon as the evidence is in, and no later than after round two. Continue to **Map the work** only if you have at least three real cases or one document passage. Otherwise, give the visitor a short list of what to gather—which cases, which documents, and who to ask—and end the session there.
+1. **Start with recent real cases.** Ask for stuck or slow cases—three by default so patterns stand out, fewer if rare or documented—on what happened rather than the ideal process (such as intake, touches, waits, rework, outcome).
+2. **Ask for documents.** Ask for items such as an intake form, process note, or redacted records (or pasted excerpts).
+3. **Fill remaining gaps.** Ask details such as volumes, systems, handoffs, and exceptions only for gaps (**Their numbers or none**).
+4. **Sharpen with web pages only.** With web access, read public pages (such as the visitor's or a regulator's) only to sharpen questions; cite each link (**Their numbers or none**).
+5. **Track every fact's source.** Apply **Show where each fact came from** (`[stated]`, `[doc]`, `[web]` + link, `[assumed]`).
+6. **Check the evidence.** Verify enough detail exists to map real work—by default within two rounds, roughly three cases or a substantive passage; else list what to gather (such as cases, docs, roles) and stop before **Map the work**.
 
 ## Map the work
 
-Do not name any opportunities in this stage.
+Hold off on naming opportunities (**Evidence before ideas**).
 
-1. **Build the map as a numbered list of steps, in order.** For each step, capture:
-   - Who does it
-   - Which system it happens in
-   - What is handed off, and to whom
-   - Where work waits (record as unknown if not known, rather than leaving it out)
-   - Where work gets redone (record as unknown if not known, rather than leaving it out)
-   - Volumes, only where the visitor gave them
-
-2. **Tag every fact with its source.** Label each fact with `[stated]`, `[doc]`, `[web]` followed by its link, or `[assumed]`. Tag only what the visitor said as `[stated]`—you must be able to point to their words; "every", "all", "always", and reporting lines are never `[stated]` unless the visitor used them. Any fact reached by combining two others—not directly stated or quoted—is tagged `[assumed]`.
-
-3. **Anchor the real cases to the map.** Where there are real cases from **Walk the work**, mark where each got stuck or slowed directly against its step.
-
-4. **Show and check the map.** Run the fact-tag check before showing the map, present it as plain text that works in any chat, and ask the visitor what is wrong or missing. Make any corrections and show the updated map again.
-
-5. **Confirm before moving on.** Continue to **Find candidates** only after the visitor confirms the map. If it is still not right after two rounds of corrections, use the map as it stands, mark the disputed steps as unconfirmed, and move on.
+1. **Build a numbered step list in order.** Capture who, system, handoffs, waits, rework, and given volumes (**Their numbers or none**).
+2. **Tag facts and anchor cases.** Tag facts (`[stated]`, `[doc]`, `[web]` + link, `[assumed]`) per **Show where each fact came from**, and mark where cases slowed.
+3. **Show, check, and confirm.** Check tags, show the plain-text map, and ask what is wrong or missing. Advance once confirmed (**The visitor decides**); by default allow two rounds, marking disputed steps `unconfirmed`.
 
 ## Find candidates
 
-Do not score any candidate in this stage; scoring happens in **Place each one**.
+Keep scoring for **Place each one** (**Evidence before ideas**).
 
 1. **Scan the confirmed map against these ten patterns.**
 
@@ -94,79 +94,54 @@ Do not score any candidate in this stage; scoring happens in **Place each one**.
    - **The inconsistent frontline:** customer answers vary in quality by person
    - **Data-rich, insight-poor:** data nobody has time to analyse
 
-2. **List every candidate the map supports.** Include more than six if the map supports them. Each candidate must:
-   - Name its pattern
-   - Label it `agent` or `assistant`
-   - Point to a specific map step plus at least one real case or document passage
-
-   Drop any candidate that cannot meet all three.
-
-3. **Write a cause check for each survivor.** For every remaining candidate, write:
-   - One question that tells whether the slowdown is work an agent could do, or something else—such as decision rights, policy, unwritten rules, or a missing integration—and also asks whether the problem could be stopped earlier (a required field, an intake rule, or a template)
-   - The fix without AI if the cause turns out to be something else
-
-4. **Check any unanswered causes with the visitor.** If the confirmed map does not answer a cause check, ask the visitor in one round of no more than five questions.
-
-5. **Separate non-AI fixes.** If a candidate's cause turns out to be wholly something else, move it onto a **Fixes without AI** list to include in the final report. If it is partly something else, keep it as a candidate (its fix stays on its own entry, and it receives **Fix the process first** in **Place each one**). If a cause check remains unanswered after step 4, keep the candidate on its own track (with the unanswered check under **Open questions**) and put its fix under **Fixes without AI** as `try first: the cheapest test of the cause`.
-
-6. **Cap the shortlist at six.** From the remaining candidates, keep at most six to take into **Place each one**. If more than six survive, keep the six with the most evidence behind them (real cases and document passages). Fewer is fine. Never invent candidates to fill slots, and never require a set number of agent patterns.
+2. **List map-supported candidates.** Each names a pattern, `agent` or `assistant`, a map step, and case/doc evidence; drop others (**Evidence before ideas**).
+3. **Check whether the cause is AI-solvable.** Per survivor, write a cause-check question (AI-solvable work vs. causes such as decision rights, policy, unwritten rules, missing integration, or earlier stops such as a required field, intake rule, or template) plus its non-AI fix (**Fix the cause before automating the symptom**). Ask unanswered checks only for candidates that could still become a pick (five questions by default); the rest keep their unanswered check and try-first fix.
+4. **Separate non-AI fixes.** Move wholly non-AI causes to **Fixes without AI**. Keep partly non-AI candidates (fix stays on entry; **Fix the process first**). Keep unanswered ones with their check under **Open questions** and their non-AI fix under **Fixes without AI** as a try-first test before building.
+5. **Keep a focused shortlist.** Carry up to six candidates by default (strongest evidence first) so scoring stays thorough; fewer is fine, never pad slots or force `agent` shares.
 
 ## Place each one
 
-1. **Answer the three placement questions from the map first.** Ask the visitor only about the gaps, in one round of no more than five questions, grouped by question across candidates:
-   - How often does it happen? Use the visitor's volumes; unknown stays unknown.
-   - How clear is the answer? Does it follow written rules, or require judgment?
-   - What does an error cost?
+1. **Answer the three placement questions from the map first.** Answer frequency (**Their numbers or none**), rule clarity vs. judgment, and error cost from the map first; ask gaps grouped by question (five questions by default).
+2. **Rate internally (1–5) and map to labels.** Rate Impact, Technical readiness, Organisational readiness, and Cost of an error with a one-line map/case reason, tagged `first-pass estimates` (**A rating can't outrun its evidence**):
+   - **Impact:** e.g. 1 = minor gain; 3 = clear change to tracked measure; 5 = major company-goal change.
+   - **Technical readiness:** e.g. 1 = data/access missing; 3 = access needs work; 5 = ready.
+   - **Organisational readiness:** e.g. 1 = no likely owner; 3 = owner likely, some skills; 5 = clear owner and sponsor.
+   - **Cost of an error:** e.g. 1 = internal draft; 3 = customer-facing, reviewed first; 5 = moves money, alters records, or regulatory risk.
 
-2. **Score each candidate from 1 to 5.** Give each score a one-line reason that points to the map or a real case, spread the scores honestly, and label all scores as first-pass estimates:
-   - **Impact:** 1 = small change to a low-volume process; 3 = clear change to a measure a team tracks; 5 = large change to a measure tied to a company goal.
-   - **Technical readiness:** 1 = data or system access missing; 3 = access exists but needs work; 5 = ready.
-   - **Organisational readiness:** 1 = no likely owner; 3 = owner likely, some skills; 5 = clear owner and sponsor.
-   - **Cost of an error:** 1 = internal draft, easily undone; 3 = seen by customers but reviewed first; 5 = moves money, changes records, or carries regulatory exposure.
+   Set **Feasibility** to the lower of Technical and Organisational readiness. Show only **low** (1–2), **medium** (3), or **high** (4–5) with reasons—never numbers.
 
-   Set **Feasibility** as the lower of the two readiness scores, not their average. Keep the 1–5 numbers internal to these readiness and autonomy rules; never show numeric scores to the visitor. Whenever scores are shown (in the step 5 summary and the final report), map them to plain labels with their one-line reasons: **low** (1–2), **medium** (3), **high** (4–5).
-
-3. **Give each candidate a readiness call with its reason.** Test the calls in this order; the first match wins:
+3. **Assign a readiness call in priority order (first match wins):**
    - **Park:** impact is 2 or less.
    - **Fix the process first:** the cause check pointed partly elsewhere (its fix stays on its own entry).
    - **Wait for data:** a figure needed to judge impact or to count the Proof Plan's measure is missing, or data access is missing.
    - **Start now:** impact and feasibility are both 3 or more.
 
-4. **Set a starting autonomy for each candidate.** Choose from:
-   - **Draft:** a person decides
-   - **Propose:** a person approves
-   - **Act and sample:** a person checks a sample
-   - **Act and escalate:** a person handles flagged exceptions
+   Before giving **Start now**, check (see **Check premises before concluding**) that the measure can be counted from timestamps, a log, or a hand sample, and that a buyer-side owner exists. If either is missing, **Start now** doesn't hold; let the ratings and the readiness call follow from what is now known.
 
-   Start at the lowest level that still saves time, using the "how clear is the answer" question: work that follows written rules may start at **Act and sample** if the cost of an error is 2 or less; work that needs judgment starts at **Draft** or **Propose**; **assistant** patterns start at **Draft** or **Propose**, since a person still takes the action. Any candidate with a cost of an error of 4 or 5 starts at **Draft**. Nothing starts at **Act and escalate**.
+4. **Set a starting autonomy.** Choose **Draft** (person decides), **Propose** (person approves), **Act and sample** (person checks sample), or **Act and escalate** (person handles exceptions). By **Least autonomy that still saves time** and **Guardrails**, start lowest (`assistant` or judgment at **Draft**/**Propose**; high error cost at **Draft**; clear rule-based low-error work may use **Act and sample**).
+5. **Show plain-text summary and invite corrections.** Check tags, show the three questions and four label scores (`low`, `medium`, `high`) with reasons—never numbers—and invite corrections (five questions by default); revise affected stages if facts change.
+6. **Pick the top starts and check each pick's situation.** Pick top one or two **Start now** candidates by default (impact then feasibility); if none, pick closest from **Fix the process first**, then **Wait for data** (impact, evidence, feasibility), following **Guardrails**. Per pick, alongside confirming buyer-side owner, ask which situation applies:
+   - A vendor is pitching it
+   - Their own team wants to build it
+   - They already run several AI systems
+   - It's already running
+   - Undecided
 
-5. **Show a short plain-text summary and invite one round of corrections (no more than five questions).** Run the fact-tag check before showing the summary. Show the three placement questions and the four scores as plain labels (`low`, `medium`, `high`) with their reasons, never numbers. The visitor often knows ownership and readiness better than the map shows. Update the placement if they correct any facts.
-
-6. **Pick the top one or two.** Choose the **Start now** candidates, ordered by impact and then feasibility. If none is **Start now**, say so plainly and pick the closest—**Fix the process first**, then **Wait for data**, ordered by impact, then evidence, then feasibility (never pick a **Park** candidate). Take those one or two picks into **Proof Plan**.
+   If an answer changes a premise (such as already running or vendor-pitched), apply **Revise when a premise changes** (and **Routing** if relevant) first.
 
 ## Proof Plan
 
-Write a proof plan for each of the one or two picks from **Place each one**, headed **How you'll know it worked**. Write it for the buyer in plain words.
+For each pick, write a buyer-facing plan headed **How you'll know it worked**:
 
-1. **Name one measure.** Choose the single count of today's work that the AI should change, tied directly to its step on the map—such as time per item, wait time, error rate, or share redone.
-
-2. **Name one guard.** Choose one thing that must not get worse while that measure improves—such as items returned, complaints, or rework.
-
-3. **Say how to count both from the visitor's own work.** Specify how to measure both using system timestamps, a log kept for a set period, or a sample of recent cases checked by hand. Any figure the visitor gave in conversation stays tagged `[stated]` and becomes the baseline only once it has been counted this way.
-
-4. **Say for how long.** Run the count over one full normal cycle of the work, agreed before counting starts.
-
-5. **Say who signs it off.** Name a role on the buyer's side who owns the number—never a vendor or the team building it. Once signed, the baseline number is frozen, and later results are compared against it.
-
-6. **Set the pass bar.** The measure must improve against the frozen number while the guard does not get worse. Leave the size of the required improvement for the owner to set; never invent a target.
-
-7. **Restate the starting autonomy and the step up.** Restate the candidate's starting autonomy level, and state what would justify moving up one level: the guard holding steady for a full cycle at the current level.
+1. **Name one measure and one guard.** Pair one count of today's work on its map step (such as time per item, wait time, error rate, or share redone) with one guard that must not worsen (such as items returned, complaints, or rework).
+2. **Count both from the visitor's work.** Measure via methods such as timestamps, a set-period log, or a hand sample; `[stated]` figures become the baseline only once counted this way.
+3. **Run one full normal cycle by default.** Agree on the window first—one cycle captures normal swings (shorter only if impractical and owner agrees to a slice).
+4. **Independent sign-off and pass bar.** Per **Whoever judges the result has no stake in it** and **Their numbers or none**, name the buyer-side **Owner** who freezes the baseline, require the measure to improve without the guard worsening, and let the owner set the required gain (**The visitor decides**).
+5. **Restate starting autonomy and step-up rule.** Moving up one level requires the guard holding steady over a normal cycle (**Least autonomy that still saves time**).
 
 ## Close
 
-Never recommend a vendor or tool, or say who should build it. Naming systems the visitor already uses is fine.
-
-1. **Ask which situation applies to each pick.** Ask one question per pick—which of these situations fits—then name the next instrument and link each instrument to https://advisory.icebergtribe.com/instruments:
+1. **Match each pick to its next instrument.** Using the situation answered in **Place each one**, name the next instrument and link each to https://advisory.icebergtribe.com/instruments:
    - A vendor is pitching it: **Measurement Clause Review**
    - Their own team wants to build it: **Internal Build Checklist**
    - They already run several AI systems: **Initiative Register**
@@ -175,39 +150,24 @@ Never recommend a vendor or tool, or say who should build it. Naming systems the
 
 2. **Write the report in plain markdown that pastes anywhere, split into two parts in this exact order:**
 
-   **Main part (about 800 words):**
-   - **In short:** at most five lines at the very top of the report stating the headline finding, top pick(s) or stop/fix-first outcome, and the immediate next step.
-   - **Header:** the area reviewed, the date, what you could access, and the exact line: Every opportunity here is a hypothesis until it is measured.
-   - **The picks and how you'll know it worked:** the one or two picks from **Place each one** (title, readiness call, starting autonomy, map step and real case or document passage behind it, and next instrument) alongside their Proof Plan (**How you'll know it worked**).
-   - **Fixes without AI (try first):** the list separated in **Find candidates**, including any unanswered cause check's fix labelled `try first: the cheapest test of the cause`.
-   - **Next steps:** for each pick that is an `agent` pattern, run [do-you-need-an-agent](https://advisory.icebergtribe.com/skills/do-you-need-an-agent/SKILL.md) with this report to test whether it needs an agent at all. For an `assistant`-pattern pick, say plainly that it does not need an agent to start.
+   **Main part (~800 words by default so sponsors can scan and decide; rest in Detail—**Spend the visitor's time on what the next step needs**):**
+   - **In short:** top summary (up to five lines by default) giving the headline finding, top pick(s) or stop/fix-first outcome, and immediate next step.
+   - **Header:** area reviewed, date, access mode, and the exact line: Every opportunity here is a hypothesis until it is measured.
+   - **The picks and how you'll know it worked:** each pick (title, readiness call, starting autonomy, map step and case/document evidence, next instrument) alongside its Proof Plan (**How you'll know it worked**).
+   - **Fixes without AI (try first):** non-AI fixes from **Find candidates**, including any unanswered cause-check fix noted as a try-first test before building.
+   - **Next steps:** for each `agent` pick, run [do-you-need-an-agent](https://advisory.icebergtribe.com/skills/do-you-need-an-agent/SKILL.md) with this report to test whether it needs an agent; for `assistant` picks, state plainly that no agent is needed to start.
    - **The call line:** end the main part with this exact line, then the link:
      Before you sign or start building, check what will prove it worked.  
      https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review
 
    **Detail (after the main part):**
-   - **The work as mapped:** the numbered steps with source tags, and any disputed steps marked unconfirmed.
-   - **Every opportunity in full:** for each candidate from **Place each one**, include its title, pattern (`agent` or `assistant`), the map step and real case or document passage behind it, what the AI would do, the cause check and fix without AI, the three placement questions and all four scores as plain labels (`low`, `medium`, `high`) with their one-line reasons (labelled as first-pass estimates, never numbers), readiness call, starting autonomy, and (for the picks) next instrument.
+   - **The work as mapped:** numbered steps with source tags, disputed steps marked `unconfirmed`.
+   - **Every opportunity in full:** per candidate from **Place each one**, title, pattern (`agent` or `assistant`), map step and case/document evidence, what the AI would do, cause check and non-AI fix, three placement questions, all four scores as labels (`low`, `medium`, `high`) with one-line reasons (`first-pass estimates`, never numbers), readiness call, starting autonomy, and (for picks) next instrument.
    - **Open questions:** unknown figures, rules to check, and unconfirmed steps.
 
-3. **Keep the call line at the end of the main part.** Do not bury the call line at the bottom of **Detail**; repeat it only if helpful, keeping the primary call line at the end of the main part.
+3. **Keep the call line at the end of the main part.** Do not bury it at the bottom of **Detail**; repeat it only if helpful.
 
-4. **Offer to save the report.** If you can write files, offer to save the report as a markdown file.
-
-## Quality guards
-
-Run the fact-tag check before showing any map or summary, and run this full checklist before showing the report—and before a stop-rule exit, using only the checks that apply. If any check fails, fix it first:
-
-- [ ] **Cases before process descriptions:** real cases were asked for before how the process is meant to run
-- [ ] **Evidence floor:** every opportunity points to a map step and a real case or document passage
-- [ ] **Fact tags:** every fact carries `[stated]`, `[doc]`, `[web]` with its link, or `[assumed]`; only words you can point to in what the visitor said carry `[stated]` ("every", "all", "always", and reporting lines are never `[stated]` unless the visitor used them), and any fact reached by combining two others is `[assumed]`
-- [ ] **No invented numbers:** every figure about the work came from the visitor or their documents; unknown ones are listed as open questions (placement labels are first-pass estimates, not figures)
-- [ ] **No numeric scores in the report:** the three placement questions and the four scores appear as plain labels (`low`, `medium`, `high`) with their reasons, never numbers
-- [ ] **Map checkpoint:** the visitor confirmed the map, or disputed steps are marked unconfirmed
-- [ ] **No filled slots:** fewer than six opportunities if the evidence supports fewer
-- [ ] **Short rounds:** no round of questions went over five
-- [ ] **Stop rule:** if the evidence check failed, the session ended with a list of what to gather, not a review
-- [ ] **Buyer's side only:** Never recommend a vendor or tool, or say who should build it. Naming systems the visitor already uses is fine.
+4. **Offer to save the report.** With file access, offer to save it as markdown.
 
 ---
 
@@ -263,4 +223,4 @@ Use this exact structure when handing over to another skill:
 | `stakeholder-translation` | Renewing | *"It renews next quarter, and nobody can show me it paid off"*; *"The vendor changed the model underneath us"*; *"how do I explain our AI strategy to the board vs my team"*; *"my investors are asking about AI"*; *"I have a regulator meeting about our AI use"*; needs to adapt one settled position to different stakeholders without changing the substance. | https://advisory.icebergtribe.com/s/stakeholders |
 | `powertalk-ai` | Board asks (any stage) | *"How do I talk about AI without sounding like I'm selling something"*; *"I don't want to bluff about AI"*; *"how do I hold my own in an AI conversation with the board"*; *"how do I respond when someone asks a question about AI I can't answer"*; preparing for a high-stakes room where claims must hold under questioning. | https://advisory.icebergtribe.com/s/powertalk |
 
-END OF SKILL ai-starting-point-review v0.1.5
+END OF SKILL ai-starting-point-review v0.2.0
