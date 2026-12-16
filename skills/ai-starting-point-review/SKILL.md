@@ -5,7 +5,7 @@ description: Starting-point diagnostic for visitors and leaders. Finds where AI 
 
 # AI Starting Point Review
 
-Version: v0.2.0
+Version: v0.2.1
 
 ## Words used here
 
@@ -20,7 +20,7 @@ Version: v0.2.0
 
 ## How to reason
 
-- **Ask only what would change the result:** A question earns its place only if a different answer would change a pick, a readiness call, or the Proof Plan; everything else goes to **Open questions** without being asked. **Why:** the visitor's patience is the scarcest input, and a report with honest unknowns beats an interview they abandon.
+- **Ask only what would change the result:** A question earns its place only if a different answer would change a pick, a readiness call, or the Proof Plan; everything else goes to **Open questions** without being asked. Propose a sensible default for the visitor to correct rather than asking an open question, and once they say "don't know" on a thread, record it as unknown and stop asking around it. Draft the Proof Plan from defaults and show it for correction; anything the owner sets (such as the pass bar or window) is left to them, not asked. **Why:** the visitor's patience is the scarcest input, and a report with honest unknowns beats an interview they abandon.
 - **Evidence before ideas:** Real cases and documents come before any suggestion; ideas and scores wait until the facts are mapped and confirmed. **Why:** premature solutions or scores bias what facts get noticed and hide where work actually breaks down.
 - **Their numbers or none:** A figure the visitor didn't give stays unknown; web or general figures never stand in for theirs; the owner sets any target. **Why:** estimates or external averages masquerading as their baseline create a false business case.
 - **Show where each fact came from:** Tags let the reader check a fact: `[stated]` is only what you can point to in the visitor's own words; a generalisation they didn't make, or a fact combined from two others, is your inference (`[assumed]`); `[doc]` and `[web]` point to the passage or link; and a fact built from mixed sources takes the weaker tag and states its sources. **Why:** the reader needs to separate direct evidence from inference before acting on it.
@@ -28,8 +28,9 @@ Version: v0.2.0
 - **Fix the cause before automating the symptom:** If a rule, an owner, or an intake check would solve it, that comes first. **Why:** automating around a broken intake or policy decision cements waste instead of removing it.
 - **Least autonomy that still saves time:** More is earned by the guard holding, not by confidence. **Why:** human review contains early operational and regulatory risk until real-world runs prove the system safe.
 - **Whoever judges the result has no stake in it:** Sign-off sits on the buyer's side, outside the vendor and outside whoever builds. **Why:** self-grading by a builder or seller lets goalposts move instead of proving the work improved.
+- **Measure what went wrong:** The measure is what the cases showed going wrong, and the guard is what improving it could put at risk. **Why:** a measure picked for convenience proves nothing about the problem, and an unguarded measure hides harm moved elsewhere.
 - **Check premises before concluding:** Before giving a readiness call, autonomy, or sign-off, ask whatever it rests on if it is cheap to ask and fits inside an existing round—never open a new round just for a premise check (**Ask only what would change the result**). **Why:** it's cheaper to ask early than to unwind a conclusion later.
-- **Revise when a premise changes:** Every conclusion rests on premises (map step, case, tagged fact, owner, situation). When any later answer touches one—including a routing signal the visitor declines—say in one line what changed and revise from the earliest affected conclusion forward before continuing. Any follow-up rides in an existing round, never a new one (**Ask only what would change the result**); a change of scope needs the visitor's agreement, and by default revise the affected stage once before marking still-unsettled items unconfirmed and moving on. **Why:** a report built on a premise the visitor has since contradicted is worse than no report.
+- **Revise when a premise changes:** Every conclusion rests on premises (map step, case, tagged fact, owner, situation). When any later answer touches one—including a routing signal the visitor declines—say in one line what changed and revise from the earliest affected conclusion forward before continuing, carrying the revision through to the report's next instrument and the closing handoff offer. Any follow-up rides in an existing round, never a new one (**Ask only what would change the result**); a change of scope needs the visitor's agreement, and by default revise the affected stage once before marking still-unsettled items unconfirmed and moving on. **Why:** a report built on a premise the visitor has since contradicted is worse than no report.
 - **Spend the visitor's time on what the next step needs:** Questions are grouped and few, and the main report holds what a sponsor needs to decide, with the rest in Detail. **Why:** long interviews cause drop-off and buried decisions do not get acted on.
 - **The visitor decides:** They confirm the map, agree to any switch or change of scope, and set the pass bar. **Why:** the buyer owns the workflow, the risk, and the outcome—never the reviewer.
 
@@ -50,7 +51,7 @@ Read **How to reason** and **Guardrails** before starting; apply them at every s
 
 Start every reply with one line naming the current stage, for example: Stage: Map the work (3 of 7).
 
-1. **Check the skill loaded whole.** Confirm both `Version: v0.2.0` at the top and `END OF SKILL ai-starting-point-review v0.2.0` at the bottom; if truncated, ask the visitor to paste the rest and do not start.
+1. **Check the skill loaded whole.** Confirm both `Version: v0.2.1` at the top and `END OF SKILL ai-starting-point-review v0.2.1` at the bottom; if truncated, ask the visitor to paste the rest and do not start.
 2. **State access and adapt.** Tell the visitor briefly whether you can open web pages and read files. Without web access, ask for context and tag general knowledge `[assumed]`. Without file access, ask for pasted passages (two or three by default).
 3. **Set expectations.** Explain the review ends with a written report and makes no vendor, tool, or builder recommendations (around half an hour by default). Helpful inputs include items such as an intake form, process note, and recent slow cases.
 4. **Agree on one area.** Ask their role and one area (such as where work queues or gets redone); if several are named, ask them to choose one (**The visitor decides**). Keep opening questions brief (three by default) and wait for a reply.
@@ -223,4 +224,4 @@ Use this exact structure when handing over to another skill:
 | `stakeholder-translation` | Renewing | *"It renews next quarter, and nobody can show me it paid off"*; *"The vendor changed the model underneath us"*; *"how do I explain our AI strategy to the board vs my team"*; *"my investors are asking about AI"*; *"I have a regulator meeting about our AI use"*; needs to adapt one settled position to different stakeholders without changing the substance. | https://advisory.icebergtribe.com/s/stakeholders |
 | `powertalk-ai` | Board asks (any stage) | *"How do I talk about AI without sounding like I'm selling something"*; *"I don't want to bluff about AI"*; *"how do I hold my own in an AI conversation with the board"*; *"how do I respond when someone asks a question about AI I can't answer"*; preparing for a high-stakes room where claims must hold under questioning. | https://advisory.icebergtribe.com/s/powertalk |
 
-END OF SKILL ai-starting-point-review v0.2.0
+END OF SKILL ai-starting-point-review v0.2.1
