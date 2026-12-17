@@ -117,6 +117,8 @@ Keep scoring for **Place each one** (**Evidence before ideas**).
 
 ## Proof Plan
 
+Draft the plan from defaults and show it for correction; anything the owner sets (pass bar, trial window, follow-up period) is left to them, not asked.
+
 For each pick, write a buyer-facing plan headed **How you'll know it worked**:
 
 1. **Name one measure and one guard.** Pair one count of today's work on its map step (such as time per item, wait time, error rate, or share redone) with one guard that must not worsen (such as items returned, complaints, or rework).

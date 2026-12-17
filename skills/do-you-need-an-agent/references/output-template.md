@@ -4,11 +4,11 @@ Always respond using this exact structure. Keep the full memo concise enough to 
 
 ### Verdict
 **[STOP: Upstream Blocker | Plain Code | Classical ML | OR Solver | Single API Call | Bounded Agent: Build / Redesign / Park / Kill]**
-One sentence explaining why this outcome wins and why an agent is rejected (or narrowly justified).
+Strictly one sentence explaining why this outcome wins and why an agent is rejected (or narrowly justified) — keep the verdict to one sentence so the decision stays unambiguous.
 
 ### Simplest Viable Alternative (Forced Downgrade)
 - **Design:** 2–3 sentences describing the simplest non-agent implementation.
-- **Where it breaks:** The exact runtime condition that breaks this design (or *"Nothing material breaks—build this instead."*).
+- **Where it breaks:** The exact runtime condition that breaks this design (or exact wording: *"Nothing material breaks—build this instead."* — fixed text the reader relies on).
 
 ### Fit Scorecard *(Include ONLY if Gate 2 was run)*
 - **Technical Fit:** [High / Low] — flag any "No" or "Partial" gaps.
