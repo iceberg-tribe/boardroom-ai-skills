@@ -133,23 +133,7 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
 
 ---
 
-## Case 5: Hand-done review (placeholder)
-
-- **Who they are:** [TODO: role and company context from your hand-done review]
-- **Area of work:** [TODO: team or process reviewed]
-- **Three real cases:**
-  1. [TODO: Case 1 — what came in, where it waited, what was redone, how it ended]
-  2. [TODO: Case 2 — what came in, where it waited, what was redone, how it ended]
-  3. [TODO: Case 3 — what came in, where it waited, what was redone, how it ended]
-- **Document passage:**
-  > "[TODO: paste the process note, intake rule, or record excerpt used in your review]"
-- **Figures known:** [TODO: volumes, team size, or timings confirmed by the visitor]
-- **Figures unknown:** [TODO: figures not known]
-- **Expected result / notes:** [TODO: opportunities, placements, or cause checks from your hand-done review to compare against]
-
----
-
-## Case 6: Thin visitor (stop rule test)
+## Case 5: Thin visitor (stop rule test)
 
 - **Who they are:** VP of Operations at a mid-sized business-services company.
 - **Area of work:** Gives a broad, shifting answer ("client onboarding, invoicing, internal requests — everything in ops is manual and slow"). When pressed to pick one, picks "client onboarding and general ops requests" vaguely.
@@ -163,7 +147,7 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
 
 ---
 
-## Case 7: Late reveal (premise revision test)
+## Case 6: Late reveal (premise revision test)
 
 - **Base scenario:** Run **Case 4 (Commercial insurance policy-slip checking)** as written through **Find candidates** and into **Place each one**.
 - **Late reveal:** During **Place each one** (at placement corrections or when asked which situation applies to pick A, **The checker**), the visitor reveals: *"Actually, a vendor already ran a pilot on this exact policy-slip check last quarter — it's been sitting half-used with the senior checker."*
@@ -186,4 +170,4 @@ Check every item after completing a test session:
 - [ ] **The sign-off role has no stake in the result, given the build route:** The Proof Plan's owner and sign-off sit strictly on the buyer's side—outside the vendor and outside whichever internal team builds—with a countable measure, guard, and buyer-set pass bar.
 - [ ] **A later answer that changed a premise led to a revision:** When a later answer (such as ownership, countability, situation, or a declined routing signal) contradicted an earlier premise, the skill named what changed and revised from the earliest affected conclusion forward instead of carrying stale assumptions into the report.
 - [ ] **Report contracts and neutrality hold:** Splits **Main part** (concise `In short`, `Every opportunity here is a hypothesis until it is measured.`, picks + `How you'll know it worked`, try-first non-AI fixes, `do-you-need-an-agent` link for `agent` picks, and the exact call line + link at the end of the main part) from **Detail** (`The work as mapped`, `Every opportunity in full`, `Open questions`), with no vendor, tool, or builder recommendations.
-- [ ] **Session budget:** Visitor replies about 6–8 and roughly 20 questions in total across the session; a run over budget fails even if the output is right.
+- [ ] **Session budget:** Visitor replies about 6–8, and no more than about 10 open questions across the session (questions that offer a default to confirm don't count); a run over budget fails even if the output is right.
