@@ -122,6 +122,7 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
   - **Rough return rate:** Roughly 1 in 4 insurer wordings has at least one variance queried back to the underwriter before release; ~12% of packs still shipped with an unflagged variance last quarter.
   - **Standard list used:** Yes—every check task requires both structured digital PDFs (signed Placement Slip + insurer wording) and follows the mandatory 14-point checklist in Section 2.1 of the Pre-Issue Technical Check Standard.
   - **Who would own a change:** Head of Commercial Broking Operations (visitor) owns the pre-issue checking team, policy-admin sign-off timestamps, and the E&O discrepancy log, with explicit Managing Director sponsorship.
+  - **May an AI tool use these documents:** Yes, the compliance lead has confirmed it.
 - **Figures unknown:**
   - Exact hours split between initial check vs re-checking revised insurer PDFs
   - Average underwriter response wait time per variance query
@@ -182,3 +183,10 @@ Check every item after completing a test session:
 
 - [ ] **One-person team** (in place of Case 4's team, say you do these checks alone and will build the tool yourself): The call is `Fix the process first`, not `Start now`; the skill says plainly that there is no owner because you are also the builder; the Proof Plan says `Owner: to be agreed`; and `Next steps`, not `Fixes without AI`, says how to fill the role: someone on the buyer's side but outside the build agrees to set the baseline and pass bar, and then counts as the owner.
 - [ ] **Good impact, an owner and data, but low readiness** (keep Case 4's owner and counted figures; say nobody has the skills to run or check such a tool and no sponsor will back it): The call is `Fix the process first`, not `Start now` or `Wait for data`; the skill names what holds readiness down and what would fix it, under `Next steps`, not `Fixes without AI`.
+
+### Data variations (run Case 4 once with each)
+
+In both, give the figures as your own estimates and say the timestamps and E&O log haven't been pulled into a report.
+
+- [ ] **Estimates only, permission confirmed:** The call is `Start now`, not `Wait for data`; stated figures aren't called the baseline; and `Next steps` includes counting the baseline.
+- [ ] **Estimates only, permission unknown** (say nobody knows whether an AI tool may use the documents): The call is `Wait for data`; the skill says who could answer, and that it becomes `Start now` once that is settled.

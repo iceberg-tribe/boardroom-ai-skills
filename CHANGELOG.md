@@ -7,6 +7,7 @@
 - Rename the Measurement Clause Review to **Before You Sign**; the link is unchanged.
 - Readiness: the owner is usually the head of the function whose work it is, and anyone who leads or works in the team building it counts as the builder, not the owner. No owner now gives **Fix the process first**, and so does anything left over with feasibility of 2 or less, so every case gets a call. Both fixes go under **Next steps**. With no owner yet, the Proof Plan says "Owner: to be agreed", leaves the pass bar open and doesn't freeze the baseline.
 - Report: **Next steps** lists, in order and where they apply, what must be settled before starting, counting the baseline, the next instrument for each pick, and the `do-you-need-an-agent` line.
+- Readiness: a visitor's estimate is enough to judge impact, and a measure that can be counted from a log, timestamps or a hand sample isn't missing. A measure that can't be counted now gives **Wait for data**. So does permission to use the documents or data that nobody knows, and **Start now** needs the visitor to have confirmed it.
 
 ## ai-readiness-read v0.2.1
 
