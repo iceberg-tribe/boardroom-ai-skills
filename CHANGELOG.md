@@ -5,7 +5,7 @@
 - Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
 - Match it in the `Sign-off independence` guardrail and Proof Plan step 4, which now names the owner and, separately, who confirms the result, listing that as an open question when the visitor does not know yet.
 - Rename the Measurement Clause Review to **Before You Sign**; the link is unchanged.
-- Readiness: an owner who is also the builder counts as no owner. No owner now gives **Fix the process first**, and so does anything left over with feasibility of 2 or less, so every case gets a call. Both fixes go under **Next steps**.
+- Readiness: the owner is usually the head of the function whose work it is, and anyone who leads or works in the team building it counts as the builder, not the owner. No owner now gives **Fix the process first**, and so does anything left over with feasibility of 2 or less, so every case gets a call. Both fixes go under **Next steps**. With no owner yet, the Proof Plan says "Owner: to be agreed", leaves the pass bar open and doesn't freeze the baseline.
 
 ## ai-readiness-read v0.2.1
 

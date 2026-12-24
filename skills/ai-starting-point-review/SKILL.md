@@ -12,7 +12,7 @@ Version: v0.3.0
 - **Visitor:** the person running this review with you, on the buyer's side.
 - **Candidate:** a possible opportunity, from **Find candidates** until it is placed. In the report, placed candidates are called opportunities.
 - **The AI:** what would do the work in an opportunity. It covers both agent and assistant patterns.
-- **Owner:** the role on the buyer's side who owns a measure. Organisational readiness asks whether one is likely.
+- **Owner:** the role on the buyer's side who owns a measure, usually the head of the function whose work it is. Anyone who leads or works in the team building it counts as the builder, not the owner. Organisational readiness asks whether an owner is likely.
 - **Before You Sign:** checks how a vendor's proposal or contract says success will be measured, before signing.
 - **Internal Build Checklist:** checks an internal team's build plan before work starts.
 - **Initiative Register:** one list of the AI systems in use, each with an owner and a measure.
@@ -125,7 +125,7 @@ For each pick, write a buyer-facing plan headed **How you'll know it worked**:
 1. **Name one measure and one guard.** Pair one count of today's work on its map step (such as time per item, wait time, error rate, or share redone) with one guard that must not worsen (such as items returned, complaints, or rework).
 2. **Count both from the visitor's work.** Measure via methods such as timestamps, a set-period log, or a hand sample; `[stated]` figures become the baseline only once counted this way.
 3. **Run one full normal cycle by default.** Agree on the window first—one cycle captures normal swings (shorter only if impractical and owner agrees to a slice).
-4. **Owner, independent confirmation, and pass bar.** Per **Whoever judges the result has no stake in it** and **Their numbers or none**, name the buyer-side **Owner** who freezes the baseline and accepts the work, and separately name who confirms whether the bar was met; if the visitor doesn't know yet, list it as an open question; if nobody qualifies, write that the result will be unconfirmed. Require the measure to improve without the guard worsening, and let the owner set the required gain (**The visitor decides**).
+4. **Owner, independent confirmation, and pass bar.** Per **Whoever judges the result has no stake in it** and **Their numbers or none**, name the buyer-side **Owner** who freezes the baseline and accepts the work, and separately name who confirms whether the bar was met; if the visitor doesn't know yet, list it as an open question; if nobody qualifies, write that the result will be unconfirmed. Require the measure to improve without the guard worsening, and let the owner set the required gain (**The visitor decides**). If there is no owner yet, write "Owner: to be agreed", leave the pass bar open, don't freeze the baseline, and point to the next step that fills the role.
 5. **Restate starting autonomy and step-up rule.** Moving up one level requires the guard holding steady over a normal cycle (**Least autonomy that still saves time**).
 
 ## Close
