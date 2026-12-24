@@ -5,7 +5,7 @@ description: Starting-point diagnostic for visitors and leaders. Finds where AI 
 
 # AI Starting Point Review
 
-Version: v0.2.2
+Version: v0.3.0
 
 ## Words used here
 
@@ -13,7 +13,7 @@ Version: v0.2.2
 - **Candidate:** a possible opportunity, from **Find candidates** until it is placed. In the report, placed candidates are called opportunities.
 - **The AI:** what would do the work in an opportunity. It covers both agent and assistant patterns.
 - **Owner:** the role on the buyer's side who owns a measure. Organisational readiness asks whether one is likely.
-- **Measurement Clause Review:** checks how a vendor's proposal or contract says success will be measured, before signing.
+- **Before You Sign:** checks how a vendor's proposal or contract says success will be measured, before signing.
 - **Internal Build Checklist:** checks an internal team's build plan before work starts.
 - **Initiative Register:** one list of the AI systems in use, each with an owner and a measure.
 - **The call:** a free 30-minute call, booked at https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review
@@ -28,7 +28,7 @@ Version: v0.2.2
 
 - **Never pick a `Park` candidate:** Low-impact work wastes buyer attention even when nothing stronger is ready yet.
 - **Nothing starts at `Act and escalate`:** Unchecked exceptions carry full operational and regulatory exposure before a guard has held for a cycle.
-- **Sign-off independence:** Only a buyer-side owner outside the vendor and outside whoever builds signs off on the baseline and pass bar.
+- **Sign-off independence:** The owner on the buyer's side, outside the vendor and outside whoever builds, sets the baseline and pass bar and accepts the work. That sign-off does not confirm the result: only someone who gains or loses nothing by the answer can, per **Whoever judges the result has no stake in it**.
 
 ## Open
 
@@ -36,7 +36,7 @@ Read **Shared principles**, **How to reason**, and **Guardrails** before startin
 
 Start every reply with one line naming the current stage, for example: Stage: Map the work (3 of 7).
 
-1. **Check the skill loaded whole.** Confirm both `Version: v0.2.2` at the top and `END OF SKILL ai-starting-point-review v0.2.2` at the bottom; if truncated, ask the visitor to paste the rest and do not start.
+1. **Check the skill loaded whole.** Confirm both `Version: v0.3.0` at the top and `END OF SKILL ai-starting-point-review v0.3.0` at the bottom; if truncated, ask the visitor to paste the rest and do not start.
 2. **State access and adapt.** Tell the visitor briefly whether you can open web pages and read files. Without web access, ask for context and tag general knowledge `[assumed]`. Without file access, ask for pasted passages (two or three by default).
 3. **Set expectations.** Explain the review ends with a written report and makes no vendor, tool, or builder recommendations (around half an hour by default). Helpful inputs include items such as an intake form, process note, and recent slow cases.
 4. **Agree on one area.** Ask their role and one area (such as where work queues or gets redone); if several are named, ask them to choose one (**The visitor decides**). Keep opening questions brief (three by default) and wait for a reply.
@@ -124,13 +124,13 @@ For each pick, write a buyer-facing plan headed **How you'll know it worked**:
 1. **Name one measure and one guard.** Pair one count of today's work on its map step (such as time per item, wait time, error rate, or share redone) with one guard that must not worsen (such as items returned, complaints, or rework).
 2. **Count both from the visitor's work.** Measure via methods such as timestamps, a set-period log, or a hand sample; `[stated]` figures become the baseline only once counted this way.
 3. **Run one full normal cycle by default.** Agree on the window first—one cycle captures normal swings (shorter only if impractical and owner agrees to a slice).
-4. **Independent sign-off and pass bar.** Per **Whoever judges the result has no stake in it** and **Their numbers or none**, name the buyer-side **Owner** who freezes the baseline, require the measure to improve without the guard worsening, and let the owner set the required gain (**The visitor decides**).
+4. **Owner, independent confirmation, and pass bar.** Per **Whoever judges the result has no stake in it** and **Their numbers or none**, name the buyer-side **Owner** who freezes the baseline and accepts the work, and separately name who confirms whether the bar was met; if the visitor doesn't know yet, list it as an open question; if nobody qualifies, write that the result will be unconfirmed. Require the measure to improve without the guard worsening, and let the owner set the required gain (**The visitor decides**).
 5. **Restate starting autonomy and step-up rule.** Moving up one level requires the guard holding steady over a normal cycle (**Least autonomy that still saves time**).
 
 ## Close
 
 1. **Match each pick to its next instrument.** Using the situation answered in **Place each one**, name the next instrument and link each to https://advisory.icebergtribe.com/instruments:
-   - A vendor is pitching it: **Measurement Clause Review**
+   - A vendor is pitching it: **Before You Sign**
    - Their own team wants to build it: **Internal Build Checklist**
    - They already run several AI systems: **Initiative Register**
    - It's already running: **Initiative Register**, then the **Internal Build Checklist** or a contract check
@@ -169,7 +169,7 @@ Reasoning principles and guardrails shared across all twelve skills in `boardroo
 - **Show where each fact came from:** Tags let the reader check a fact: `[stated]` is only what you can point to in the visitor's own words; a generalisation they didn't make, or a fact combined from two others, is your inference (`[assumed]`); `[doc]` and `[web]` point to the passage or link; and a fact built from mixed sources takes the weaker tag and states its sources. **Why:** the reader needs to separate direct evidence from inference before acting on it.
 - **Specific over general:** Ask for the concrete case, figure, or example, and challenge buzzwords or generic claims so every assertion can be checked against real work. **Why:** vague claims and sector-wide generalities hide what is actually happening and produce advice nobody can act on.
 - **Fix the cause before automating the symptom:** If a rule, an owner, or an intake check would solve it, that comes first. **Why:** automating around a broken intake or policy decision cements waste instead of removing it.
-- **Whoever judges the result has no stake in it:** Sign-off sits on the buyer's side, outside the vendor and outside whoever builds. **Why:** self-grading by a builder or seller lets goalposts move instead of proving the work improved.
+- **Whoever judges the result has no stake in it:** The owner on the buyer's side, who is neither the vendor nor whoever builds, sets the baseline and the pass bar, and accepts the work. Whether the bar was met is confirmed by someone who gains or loses nothing by the answer: not the vendor, not whoever builds, and not the owner if the result reflects on them. If there is nobody like that, call the result unconfirmed. **Why:** self-grading by a builder or seller lets goalposts move instead of proving the work improved.
 - **Measure what went wrong:** The measure is what the cases showed going wrong, and the guard is what improving it could put at risk. **Why:** a measure picked for convenience proves nothing about the problem, and an unguarded measure hides harm moved elsewhere.
 - **Check premises before concluding:** Before giving a verdict, rating, or recommendation, ask whatever premise it rests on if it is cheap to ask and fits inside an existing round—never open a new round just for a premise check (**Ask only what would change the result**). **Why:** it's cheaper to ask early than to unwind a conclusion later.
 - **Revise when a premise changes:** Every conclusion rests on premises (a step, a case, a tagged fact, an owner, a situation). When any later answer touches one—including a routing signal the visitor declines—say in one line what changed and revise from the earliest affected conclusion forward before continuing, keeping any follow-up inside an existing round (**Ask only what would change the result**) and confirming any change of scope with the visitor. By default revise the affected part once; if it is still unsettled, mark it unconfirmed and move on. **Why:** an output built on a premise the visitor has since contradicted is worse than no output.
@@ -236,4 +236,4 @@ Use this exact structure when handing over to another skill:
 | `stakeholder-translation` | Renewing | *"It renews next quarter, and nobody can show me it paid off"*; *"The vendor changed the model underneath us"*; *"how do I explain our AI strategy to the board vs my team"*; *"my investors are asking about AI"*; *"I have a regulator meeting about our AI use"*; needs to adapt one settled position to different stakeholders without changing the substance. | https://advisory.icebergtribe.com/s/stakeholders |
 | `powertalk-ai` | Board asks (any stage) | *"How do I talk about AI without sounding like I'm selling something"*; *"I don't want to bluff about AI"*; *"how do I hold my own in an AI conversation with the board"*; *"how do I respond when someone asks a question about AI I can't answer"*; preparing for a high-stakes room where claims must hold under questioning. | https://advisory.icebergtribe.com/s/powertalk |
 
-END OF SKILL ai-starting-point-review v0.2.2
+END OF SKILL ai-starting-point-review v0.3.0

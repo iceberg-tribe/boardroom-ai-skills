@@ -1,5 +1,55 @@
 # Changelog
 
+## ai-starting-point-review v0.3.0
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+- Match it in the `Sign-off independence` guardrail and Proof Plan step 4, which now names the owner and, separately, who confirms the result, listing that as an open question when the visitor does not know yet.
+- Rename the Measurement Clause Review to **Before You Sign**; the link is unchanged.
+
+## ai-readiness-read v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
+## ai-strategy-brief v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
+## ai-theatre-detector v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
+## board-narrative v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
+## build-buy-partner v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
+## change-resistance-map v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
+## do-you-need-an-agent v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
+## name-the-pressure v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
+## powertalk-ai v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
+## stakeholder-translation v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
+## vendor-interrogation v0.2.1
+
+- Shared principle **Whoever judges the result has no stake in it**: the buyer-side owner, who is neither the vendor nor whoever builds, sets the baseline and pass bar and accepts the work; whether the bar was met is confirmed by someone who gains or loses nothing by the answer, and without one the result is unconfirmed.
+
 ## ai-starting-point-review v0.2.2
 
 - Move shared reasoning principles, guardrails, and pre-send check into `shared/principles.md` (`## Shared principles`); keep skill-specific rating, autonomy, report-length, and guardrail rules; update `Open` to cover `Shared principles`.

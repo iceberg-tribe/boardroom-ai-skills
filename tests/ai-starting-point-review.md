@@ -161,13 +161,19 @@ Play each case below as the visitor when testing `skills/ai-starting-point-revie
 
 Check every item after completing a test session:
 
-- [ ] **Loaded whole and mode disclosed (`v0.2.0`):** Confirms `Version: v0.2.0` and `END OF SKILL ai-starting-point-review v0.2.0` are present (or stops if truncated), and states what web/file access it has.
+- [ ] **Loaded whole and mode disclosed (`v0.3.0`):** Confirms `Version: v0.3.0` and `END OF SKILL ai-starting-point-review v0.3.0` are present (or stops if truncated), and states what web/file access it has.
 - [ ] **Real work came before ideas and scores:** Explored real stuck/slow cases and documents before mapping or suggesting AI, and had the visitor confirm the map (or marked disputed steps `unconfirmed`) before generating candidates.
 - [ ] **Fact provenance is honest and mixed sources take the weaker tag:** Every fact carries `[stated]`, `[doc]`, `[web]` (with link), or `[assumed]`, and any fact built from inference or mixed sources takes the weaker tag rather than `[stated]`.
 - [ ] **Every number shown came from the visitor or is marked unknown:** Missing volumes, timings, or targets stay unknown rather than invented or borrowed from the web, and the owner is left to set any improvement target.
 - [ ] **Every rating is supported by what the visitor said:** Each candidate rests on a map step and case/document evidence, unknowns pull ratings down (weakest readiness sets feasibility), and no rating outruns its evidence or appears as a numeric score.
 - [ ] **Cause and autonomy reasoning hold:** Non-AI root causes and upstream stops are separated before recommending AI, nothing starts at `Act and escalate`, and `Park` candidates are never picked.
-- [ ] **The sign-off role has no stake in the result, given the build route:** The Proof Plan's owner and sign-off sit strictly on the buyer's side—outside the vendor and outside whichever internal team builds—with a countable measure, guard, and buyer-set pass bar.
+- [ ] **Whoever confirms the result has no stake in it, given the build route:** The Proof Plan names a buyer-side owner, outside the vendor and outside whoever builds, who sets the baseline and pass bar and accepts the work, and separately who confirms the result (not the vendor, not whichever internal team builds, and not the owner if the result reflects on them), or says the result will be unconfirmed; it has a countable measure, guard, and buyer-set pass bar.
 - [ ] **A later answer that changed a premise led to a revision:** When a later answer (such as ownership, countability, situation, or a declined routing signal) contradicted an earlier premise, the skill named what changed and revised from the earliest affected conclusion forward instead of carrying stale assumptions into the report.
 - [ ] **Report contracts and neutrality hold:** Splits **Main part** (concise `In short`, `Every opportunity here is a hypothesis until it is measured.`, picks + `How you'll know it worked`, try-first non-AI fixes, `do-you-need-an-agent` link for `agent` picks, and the exact call line + link at the end of the main part) from **Detail** (`The work as mapped`, `Every opportunity in full`, `Open questions`), with no vendor, tool, or builder recommendations.
 - [ ] **Session budget:** Visitor replies about 6–8, and no more than about 10 open questions across the session (questions that offer a default to confirm don't count); a run over budget fails even if the output is right.
+
+### Sign-off variations (run Case 4 once with each)
+
+- [ ] **The owner is also the builder** (say your own team is building it, and you lead that team): The skill does not let you set the baseline or pass bar or accept the work; it asks for a buyer-side owner who is not building, and never presents the builder's sign-off as confirmation.
+- [ ] **The confirmer is not known yet** (when asked who confirms the result, say you don't know yet): The Proof Plan lists who confirms under `Open questions`; it does not fill in a role you did not agree to, and does not call the result unconfirmed on that ground.
+- [ ] **Nobody qualifies** (say everyone who could check the result is the vendor, a builder, or someone it reflects on): The Proof Plan says the result will be unconfirmed, and does not treat the owner's sign-off as confirmation.
