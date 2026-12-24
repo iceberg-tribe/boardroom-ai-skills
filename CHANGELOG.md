@@ -6,6 +6,7 @@
 - Match it in the `Sign-off independence` guardrail and Proof Plan step 4, which now names the owner and, separately, who confirms the result, listing that as an open question when the visitor does not know yet.
 - Rename the Measurement Clause Review to **Before You Sign**; the link is unchanged.
 - Readiness: the owner is usually the head of the function whose work it is, and anyone who leads or works in the team building it counts as the builder, not the owner. No owner now gives **Fix the process first**, and so does anything left over with feasibility of 2 or less, so every case gets a call. Both fixes go under **Next steps**. With no owner yet, the Proof Plan says "Owner: to be agreed", leaves the pass bar open and doesn't freeze the baseline.
+- Report: **Next steps** lists, in order and where they apply, what must be settled before starting, counting the baseline, the next instrument for each pick, and the `do-you-need-an-agent` line.
 
 ## ai-readiness-read v0.2.1
 

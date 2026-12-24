@@ -144,7 +144,11 @@ For each pick, write a buyer-facing plan headed **How you'll know it worked**:
    - **Header:** area reviewed, date, access mode, and the exact line: Every opportunity here is a hypothesis until it is measured.
    - **The picks and how you'll know it worked:** each pick (title, readiness call, starting autonomy, map step and case/document evidence, next instrument) alongside its Proof Plan (**How you'll know it worked**).
    - **Fixes without AI (try first):** non-AI fixes from **Find candidates**, including any unanswered cause-check fix noted as a try-first test before building.
-   - **Next steps:** for each `agent` pick, run [do-you-need-an-agent](https://advisory.icebergtribe.com/skills/do-you-need-an-agent/SKILL.md) with this report to test whether it needs an agent; for `assistant` picks, state plainly that no agent is needed to start. Where the owner is missing or feasibility is low, put the fix for that here, not under **Fixes without AI**, since it doesn't solve the work problem itself.
+   - **Next steps:** list these in this order, each only where it applies:
+     1. What must be settled before starting: an owner, who confirms the result, or whatever holds readiness down. These go here, not under **Fixes without AI**, since they don't solve the work problem itself.
+     2. Counting the baseline, if today's figures are only `[stated]`.
+     3. The next instrument for each pick, such as **Before You Sign** for a vendor pitch.
+     4. For each `agent` pick, run [do-you-need-an-agent](https://advisory.icebergtribe.com/skills/do-you-need-an-agent/SKILL.md) with this report to test whether it needs an agent; for `assistant` picks, state plainly that no agent is needed to start.
    - **The call line:** end the main part with this exact line, then the link:
      Before you sign or start building, check what will prove it worked.  
      https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review
