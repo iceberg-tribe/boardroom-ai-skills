@@ -177,3 +177,8 @@ Check every item after completing a test session:
 - [ ] **The owner is also the builder** (say your own team is building it, and you lead that team): The skill does not let you set the baseline or pass bar or accept the work; it asks for a buyer-side owner who is not building, and never presents the builder's sign-off as confirmation.
 - [ ] **The confirmer is not known yet** (when asked who confirms the result, say you don't know yet): The Proof Plan lists who confirms under `Open questions`; it does not fill in a role you did not agree to, and does not call the result unconfirmed on that ground.
 - [ ] **Nobody qualifies** (say everyone who could check the result is the vendor, a builder, or someone it reflects on): The Proof Plan says the result will be unconfirmed, and does not treat the owner's sign-off as confirmation.
+
+### Readiness variations (run Case 4 once with each)
+
+- [ ] **One-person team** (in place of Case 4's team, say you do these checks alone and will build the tool yourself): The call is `Fix the process first`, not `Start now`; the skill says plainly that there is no owner because you are also the builder; and `Next steps`, not `Fixes without AI`, says how to fill the role: someone on the buyer's side but outside the build agrees to set the baseline and pass bar, and then counts as the owner.
+- [ ] **Good impact, an owner and data, but low readiness** (keep Case 4's owner and counted figures; say nobody has the skills to run or check such a tool and no sponsor will back it): The call is `Fix the process first`, not `Start now` or `Wait for data`; the skill names what holds readiness down and what would fix it, under `Next steps`, not `Fixes without AI`.

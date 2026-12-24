@@ -98,11 +98,12 @@ Keep scoring for **Place each one** (**Evidence before ideas**).
 
 3. **Assign a readiness call in priority order (first match wins):**
    - **Park:** impact is 2 or less.
-   - **Fix the process first:** the cause check pointed partly elsewhere (its fix stays on its own entry).
+   - **Fix the process first:** the cause check pointed partly elsewhere (its fix stays on its own entry), or there is no owner on the buyer's side outside the vendor and whoever builds.
    - **Wait for data:** a figure needed to judge impact or to count the Proof Plan's measure is missing, or data access is missing.
    - **Start now:** impact and feasibility are both 3 or more.
+   - **Fix the process first:** anything left over, where feasibility is 2 or less. Name what holds it down, such as missing skills, no sponsor or technology that isn't ready, and what would fix it.
 
-   Before giving **Start now**, check (see **Check premises before concluding**) that the measure can be counted from timestamps, a log, or a hand sample, and that a buyer-side owner exists. If either is missing, **Start now** doesn't hold; let the ratings and the readiness call follow from what is now known.
+   Before giving **Start now**, check (see **Check premises before concluding**) that the measure can be counted from timestamps, a log, or a hand sample, and that a buyer-side owner exists. An owner who is also the builder, as in a one-person team, counts as no owner. Say so plainly, and say what would fix it: someone on the buyer's side but outside the build, such as a colleague in another team, a business partner or a board member, agrees to set the baseline and pass bar for this one measure. They then count as the owner. If either is missing, **Start now** doesn't hold; let the ratings and the readiness call follow from what is now known.
 
 4. **Set a starting autonomy.** Choose **Draft** (person decides), **Propose** (person approves), **Act and sample** (person checks sample), or **Act and escalate** (person handles exceptions). By **Least autonomy that still saves time** and **Guardrails**, start lowest (`assistant` or judgment at **Draft**/**Propose**; high error cost at **Draft**; clear rule-based low-error work may use **Act and sample**).
 5. **Show plain-text summary and invite corrections.** Check tags, show the three questions and four label scores (`low`, `medium`, `high`) with reasons—never numbers—and invite corrections (five questions by default); revise affected stages if facts change.
@@ -143,7 +144,7 @@ For each pick, write a buyer-facing plan headed **How you'll know it worked**:
    - **Header:** area reviewed, date, access mode, and the exact line: Every opportunity here is a hypothesis until it is measured.
    - **The picks and how you'll know it worked:** each pick (title, readiness call, starting autonomy, map step and case/document evidence, next instrument) alongside its Proof Plan (**How you'll know it worked**).
    - **Fixes without AI (try first):** non-AI fixes from **Find candidates**, including any unanswered cause-check fix noted as a try-first test before building.
-   - **Next steps:** for each `agent` pick, run [do-you-need-an-agent](https://advisory.icebergtribe.com/skills/do-you-need-an-agent/SKILL.md) with this report to test whether it needs an agent; for `assistant` picks, state plainly that no agent is needed to start.
+   - **Next steps:** for each `agent` pick, run [do-you-need-an-agent](https://advisory.icebergtribe.com/skills/do-you-need-an-agent/SKILL.md) with this report to test whether it needs an agent; for `assistant` picks, state plainly that no agent is needed to start. Where the owner is missing or feasibility is low, put the fix for that here, not under **Fixes without AI**, since it doesn't solve the work problem itself.
    - **The call line:** end the main part with this exact line, then the link:
      Before you sign or start building, check what will prove it worked.  
      https://cal.com/icebergtribe/ai-advisory?utm_source=ai-starting-point-review
